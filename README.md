@@ -24,7 +24,6 @@ I build web products from UI to deployment. My work includes a 27-page CMS-drive
 ## Resume
 
 - **[Primary resume (PDF)](Aarshit-Jolapara-Resume.pdf)** — main application version.
-- **[Referral resume (PDF)](Arshit-Jolapara-Referral-Resume.pdf)** — alternate email version.
 
 ## Selected work
 

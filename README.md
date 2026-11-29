@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/intro.png" alt="Welcome to Arshit Jolapara's GitHub profile" width="100%" />
-</p>
-
 <h1 align="center">Hi, I'm Arshit Jolapara 👋</h1>
 <p align="center"><strong>Software Engineer · Frontend & Full-Stack Development</strong></p>
 <p align="center">React · Next.js · TypeScript · Node.js · PostgreSQL</p>
@@ -118,9 +114,5 @@ You can also [browse my public repositories](https://github.com/Aarshit-33?tab=r
   <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Aarshit-33&layout=compact&theme=github_dark&hide_border=true" alt="Languages used in public repositories" />
 </p>
 <p align="center"><img src="https://streak-stats.demolab.com?user=Aarshit-33&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" /></p>
-
-<p align="center">
-  <img src="assets/bye.png" alt="Thanks for visiting" width="75%" />
-</p>
 
 <p align="center"><a href="mailto:aarshitjolapara11@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/aarshitjolapara/">LinkedIn</a> · <a href="https://github.com/Aarshit-33">GitHub</a></p>

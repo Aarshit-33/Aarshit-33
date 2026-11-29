@@ -10,13 +10,21 @@
   <a href="https://www.linkedin.com/in/aarshitjolapara/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:aarshitjolapara11@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://leetcode.com/jaarshit/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
+  <a href="https://arshit.growthgrid.studio"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-183153?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="Aarshit-Jolapara-Resume.pdf"><img alt="Resume PDF" src="https://img.shields.io/badge/Resume-PDF-26734D?style=for-the-badge" /></a>
 </p>
 
 I build web products from UI to deployment. My work includes a 27-page CMS-driven website, a custom CMS-backed agency site with 3D animation, reusable React components, API integrations, and deployment pipelines. I've worked at **Infocusp Innovations**, **MAQ Software**, and **Datacare Softech**, alongside independent and collaborative projects.
 
 - Based in Ahmedabad, India. Open to **frontend, full-stack, and software engineering** roles.
+- Portfolio: **[arshit.growthgrid.studio](https://arshit.growthgrid.studio)**.
 - I work mainly with **TypeScript, JavaScript, React, Next.js, Node.js, and Express**.
 - I also build with **PostgreSQL, MongoDB, Sanity, Python/FastAPI, and AI APIs**.
+
+## Resume
+
+- **[Primary resume (PDF)](Aarshit-Jolapara-Resume.pdf)** — main application version.
+- **[Referral resume (PDF)](Arshit-Jolapara-Referral-Resume.pdf)** — alternate email version.
 
 ## Selected work
 
@@ -24,7 +32,7 @@ I build web products from UI to deployment. My work includes a 27-page CMS-drive
 
 `Next.js` `Three.js` `GSAP` `MongoDB` `Custom CMS` `Vercel`
 
-Built and deployed an animated website for a software agency as a freelance project. It combines Three.js visuals and GSAP motion with a custom content management system backed by MongoDB. Site content can be edited through the CMS without changing the frontend code. I handled the implementation and Vercel deployment.
+Built and deployed an animated agency website with Three.js, GSAP, and a MongoDB-backed CMS. The team can update portfolio content without code changes. I worked on keeping the 3D hero responsive through lighter models, smoother loading transitions, and off-screen cleanup, alongside CMS integration and Vercel deployment.
 
 **[Visit website](https://growthgrid.studio/)** · Source is private.
 
@@ -43,7 +51,7 @@ Independently built and launched a **27-page** responsive website using reusable
 | **API Mock CLI** | Starts mock HTTP servers from OpenAPI specs, with schema-based responses, latency simulation, validation, proxy recording, and HAR replay. A collaborative code project. | [TypeScript / Node.js](https://github.com/Aarshit-33/API_Mock_CLI) |
 | **CLEAR** | A personal thought-capture and daily-focus tool, with a background task processor and optional Gemini task extraction. | [TypeScript / client–server / Gemini API](https://github.com/Aarshit-33/clear) |
 | **Nexus Business** | MERN accounting dashboard for expenses, employees, customers, vendors, sales, and invoices. | [React / Express / MongoDB](https://github.com/Aarshit-33/Nexus-Business) |
-| **AI Quizzer** | AI-assisted quiz generation experiment with separate auth, quiz, and AI services and Docker Compose setup. | [Node.js / Python / OpenAI API](https://github.com/Aarshit-33/AI-Quizzer) |
+| **AI Quizzer** | Adaptive quiz platform with Node.js services for sign-in and quiz management, MongoDB for quiz data, and a Python service using the Groq API to generate questions and difficulty-aware hints. | [Node.js / Python / MongoDB / Groq API / Docker Compose](https://github.com/Aarshit-33/AI-Quizzer) |
 | **Smart Document Assistant** | Document question-answering prototype for PDF, DOCX, and PPTX using parsing, embeddings, FAISS retrieval, and a Gradio UI. | [Python / FAISS / Mistral](https://github.com/Aarshit-33/Smart-Document-Assistant) |
 | **EchoMeet** | Meeting-platform backend exploration, including an authentication service and relational data setup. | [Backend service](https://github.com/Aarshit-33/EchoMeet) |
 | **PixelCrypt** | Team project for hiding and extracting messages in images using pixel-based encoding techniques. | [Python / Flask / OpenCV](https://github.com/Aarshit-33/PixelCrypt) |
@@ -61,16 +69,16 @@ You can also [browse my public repositories](https://github.com/Aarshit-33?tab=r
 ### Infocusp Innovations · Associate Software Engineer
 **Feb 2026 – Nov 2026 · Ahmedabad**
 
-- Designed prompts and manually evaluated AI-generated mobile apps for interface quality, functionality, API integrations, and database behavior.
-- Analyzed AI-agent execution traces, logged recurring failures, and made **5+ targeted agent skill-file changes**.
-- Tested text- and voice-driven mobile assistant flows and reported multi-step task failures; contributed to an internal Python/React tournament-management tool.
+- Wrote and revised prompts for AI-generated apps, checking navigation, API responses, and Firebase data synchronization.
+- Reviewed AI-agent execution logs weekly and made **5+ updates** to skill files to address recurring instruction gaps.
+- Tested voice- and text-driven ordering and booking flows, documented reproducible failures, and contributed to an internal Python/React tournament portal.
 
 ### MAQ Software · Software Engineer 1
 **Jul 2025 – Jan 2026 · Noida**
 
-- Built reusable React components from Figma for a **four-site Angular-to-Power Pages migration**, including a gallery with filtering and sorting.
-- Researched feature parity, built proof-of-concepts, integrated existing Azure Functions with the UI, reviewed PRs, and coordinated changes with the client.
-- Independently configured and maintained **Azure DevOps CI/CD** pipelines for development, UAT, and production in about 2.5 weeks.
+- Built reusable React components from Figma designs while migrating **4 sites** from Angular to Microsoft Power Pages.
+- Created a React feature gallery with sorting and filtering, and connected UI components to Azure Functions and REST APIs.
+- Independently set up and maintained **Azure DevOps YAML CI/CD pipelines** for development, UAT, and production in about 2.5 weeks.
 
 ### MAQ Software · Associate Software Engineer Intern
 **Jan 2025 – Jun 2025 · Noida**
@@ -81,23 +89,28 @@ You can also [browse my public repositories](https://github.com/Aarshit-33?tab=r
 ### Datacare Softech · Full-Stack Developer Intern
 **Summer 2024 · Ahmedabad**
 
-- Built **18+ reusable React components** across **3+ pages** and integrated Node.js/Express REST APIs.
-- Worked with MongoDB and Cloudinary for data and image upload flows.
+- Built **18+ reusable React components** across **3+ pages** and developed Node.js REST APIs backed by MongoDB.
+- Integrated Cloudinary for image uploads and delivery.
 
 ## Toolbox
 
 | Area | Technologies I've used |
 | --- | --- |
 | **Frontend** | React, Next.js, TypeScript, JavaScript, Tailwind CSS, HTML, CSS, Three.js, GSAP |
-| **Backend** | Node.js, Express, REST APIs, Python, FastAPI, NestJS (projects) |
+| **Backend** | Node.js, Express, Python, Flask, FastAPI, NestJS (projects), REST APIs, microservices, API gateways (project use) |
 | **Data & CMS** | PostgreSQL, MongoDB, Prisma, Sanity, custom MongoDB-backed CMS |
-| **Cloud & tools** | Vercel, Azure DevOps, CI/CD, Git, Docker/Compose (project use) |
-| **AI** | OpenAI API integrations, document retrieval prototypes, manual LLM/agent evaluation |
+| **Cloud & tools** | Vercel, Azure DevOps, AWS (basics), CI/CD, Git, Docker/Compose (project use) |
+| **AI** | Groq and OpenAI API integrations, RAG/LangChain prototypes, manual LLM/agent evaluation, prompt testing |
 
 ## Education
 
 - **B.Tech, Computer Science and Engineering**, Nirma University (2022–2025), **CGPA 7.51/10**
 - **Diploma, Computer Engineering**, Darshan Institute (2019–2022), **CGPA 9.65/10**
+
+## Highlights
+
+- **LeetCode:** 1,924 rating; 650+ problems solved.
+- **Smart India Hackathon 2023:** College-level 3rd place among 90 teams.
 
 ## GitHub activity
 

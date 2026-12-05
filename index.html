@@ -288,6 +288,16 @@
     .edu-item strong { display: block; font-size: 15px; }
     .edu-item small { display: block; color: #a2b5b3; font-size: 12px; margin-top: 4px; }
     .edu-item .grade { color: var(--accent); font: 11px var(--mono); margin-top: 11px; }
+    .certification-card {
+      display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .85fr);
+      align-items: center; gap: clamp(20px, 4vw, 52px); padding: clamp(20px, 4vw, 42px);
+      border: 1px solid var(--line); border-radius: 14px; background: #122026;
+    }
+    .certification-card h3 { margin: 10px 0 16px; font-size: clamp(24px, 3vw, 36px); line-height: 1.15; letter-spacing: -.035em; }
+    .certification-issuer { color: var(--accent); font-size: 12px; }
+    .certification-dates { margin: 0 0 22px; color: var(--muted); font-size: 13px; }
+    .certification-preview { display: block; border-radius: 8px; overflow: hidden; }
+    .certification-preview img { display: block; width: 100%; height: auto; }
     .contact-section { padding: 110px 0 75px; }
     .contact-panel { border: 1px solid #5c816b70; border-radius: 18px; padding: clamp(36px, 6vw, 74px); background: radial-gradient(circle at 90% 8%, #89c3a327, transparent 36%), linear-gradient(130deg, #15272b, #0e1b22); position: relative; overflow: hidden; }
     .contact-panel::after { content: "AJ"; position: absolute; font-size: 250px; font-weight: 800; letter-spacing: -.13em; color: #d8ffae08; right: 3%; top: -95px; pointer-events: none; }
@@ -334,6 +344,7 @@
       .language-chart { border-left: none; border-top: 1px solid #345047; padding: 25px 0 0; }
       .job { grid-template-columns: 175px 1fr; gap: 20px; }
       .about-grid { grid-template-columns: 1fr; gap: 20px; }
+      .certification-card { grid-template-columns: 1fr; }
     }
     @media (max-width: 560px) {
       .hero h1 { font-size: clamp(46px, 12vw, 64px); }
@@ -390,7 +401,7 @@
         <span>Arshit Jolapara<small>SOFTWARE ENGINEER</small></span>
       </a>
       <nav class="nav" id="primary-nav" aria-label="Main navigation">
-        <a href="#work">WORK</a><a href="#experience">EXPERIENCE</a><a href="#skills">SKILLS</a><a href="#about">ABOUT</a><a href="#contact">CONTACT</a>
+        <a href="#work">WORK</a><a href="#experience">EXPERIENCE</a><a href="#skills">SKILLS</a><a href="#about">ABOUT</a><a href="#certifications">CERTIFICATIONS</a><a href="#contact">CONTACT</a>
       </nav>
       <div class="header-actions">
         <a class="button button-outline" href="Aarshit-Jolapara-Resume.pdf" target="_blank" rel="noopener">RESUME <span aria-hidden="true">↗</span></a>
@@ -635,6 +646,23 @@
           <div class="edu-item"><strong>Smart India Hackathon 2023</strong><small>College-level 3rd place among 90 teams</small></div>
         </aside>
       </div>
+    </section>
+
+    <section class="section container" id="certifications" aria-labelledby="certifications-title">
+      <div class="section-head">
+        <h2 id="certifications-title">Certifications</h2>
+      </div>
+      <article class="certification-card">
+        <div>
+          <span class="certification-issuer mono">ANTHROPIC</span>
+          <h3>Claude Certified Developer - Foundations</h3>
+          <p class="certification-dates">Issued <time datetime="2026-12-04">4 Dec 2026</time> · Expires <time datetime="2027-12-04">4 Dec 2027</time></p>
+          <a class="button button-outline" href="https://www.credly.com/badges/be0deb84-2872-4385-ba56-eb27f411e2ec" target="_blank" rel="noopener noreferrer">VERIFY ON CREDLY <span aria-hidden="true">↗</span></a>
+        </div>
+        <a class="certification-preview" href="assets/claude-certified-developer-foundations.webp" target="_blank" rel="noopener">
+          <img src="assets/claude-certified-developer-foundations.webp" width="2048" height="1582" loading="lazy" alt="View Arshit Jolapara’s Claude Certified Developer - Foundations certificate">
+        </a>
+      </article>
     </section>
 
     <section class="contact-section container" id="contact" aria-labelledby="contact-title">

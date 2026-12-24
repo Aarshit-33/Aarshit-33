@@ -2,818 +2,241 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#091015">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#bfe5d1">
   <meta name="description" content="Arshit Jolapara is a software engineer building frontend and full-stack products with React, Next.js, TypeScript, Node.js, and modern CMS systems. Explore work, experience, and projects.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Arshit Jolapara | Software Engineer">
   <meta property="og:description" content="Selected production work, engineering experience, and open-source projects.">
-  <meta property="og:image" content="https://raw.githubusercontent.com/Aarshit-33/Aarshit-33/main/assets/intro.png">
+  <meta property="og:url" content="https://arshit.growthgrid.studio/">
+  <meta property="og:image" content="https://arshit.growthgrid.studio/assets/desk/social.jpg">
+  <meta name="twitter:card" content="summary_large_image">
   <title>Arshit Jolapara — Software Engineer</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23091015'/%3E%3Ctext x='12' y='44' font-family='Arial' font-size='30' font-weight='800' fill='%23c6ff83'%3EAJ%3C/text%3E%3C/svg%3E">
-  <style>
-    :root {
-      color-scheme: dark;
-      --bg: #091015;
-      --bg-soft: #101a20;
-      --card: #121e24;
-      --line: #26363c;
-      --text: #f2f6f2;
-      --muted: #9aadb0;
-      --accent: #c6ff83;
-      --accent-2: #9de2db;
-      --font: "Inter", "Segoe UI", Arial, sans-serif;
-      --mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
-      --container: 1200px;
-    }
-    *, *::before, *::after { box-sizing: border-box; }
-    html { scroll-behavior: smooth; scroll-padding-top: 92px; }
-    body {
-      margin: 0; background: var(--bg); color: var(--text); font-family: var(--font);
-      line-height: 1.6; -webkit-font-smoothing: antialiased; overflow-x: hidden;
-    }
-    body::before {
-      content: ""; position: absolute; top: 0; left: 0; right: 0; height: 1000px;
-      pointer-events: none; z-index: -1;
-      background: radial-gradient(circle at 79% 21%, #54816630, transparent 36%),
-                  radial-gradient(circle at 8% 30%, #468a8a16, transparent 30%);
-    }
-    ::selection { background: var(--accent); color: #111c17; }
-    a { color: inherit; text-decoration: none; }
-    a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
-    button { font: inherit; }
-    .container { width: min(calc(100% - 64px), var(--container)); margin: 0 auto; }
-    .mono, .eyebrow, .label, .tag, .nav, .section-no, .button, .eyebrow-small, .filter {
-      font-family: var(--mono);
-    }
-    .skip-link {
-      position: absolute; left: 20px; top: -90px; z-index: 100;
-      padding: 12px 18px; background: var(--accent); color: #0c1510;
-    }
-    .skip-link:focus { top: 12px; }
-    .site-header {
-      position: sticky; top: 0; z-index: 50; backdrop-filter: blur(24px);
-      border-bottom: 1px solid #ffffff10; background: #091015df;
-    }
-    .header-inner {
-      min-height: 78px; display: flex; align-items: center; justify-content: space-between; gap: 28px;
-    }
-    .brand { display: inline-flex; align-items: center; gap: 13px; font-size: 17px; font-weight: 750; letter-spacing: -.04em; white-space: nowrap; }
-    .brand-mark {
-      display: grid; place-items: center; width: 38px; height: 38px; border-radius: 11px;
-      background: var(--accent); color: #0a1610; font-weight: 900; letter-spacing: -.06em; font-size: 15px;
-      box-shadow: 0 0 35px #c6ff8320;
-    }
-    .brand small { display: block; color: var(--muted); font-size: 10px; font-weight: 500; letter-spacing: .045em; font-family: var(--mono); margin-top: -4px; }
-    .nav { display: flex; align-items: center; gap: clamp(12px, 2.15vw, 31px); color: #c5d2d1; font-size: 11px; letter-spacing: .035em; }
-    .nav a { transition: color .2s; }
-    .nav a:hover, .nav a[aria-current="true"] { color: var(--accent); }
-    .header-actions { display: flex; align-items: center; gap: 12px; }
-    .button {
-      border: 1px solid var(--line); display: inline-flex; align-items: center; justify-content: center; gap: 10px;
-      padding: 13px 18px; font-size: 11px; font-weight: 700; letter-spacing: .035em;
-      transition: transform .2s, background .2s, border-color .2s, color .2s; cursor: pointer;
-      border-radius: 8px; white-space: nowrap;
-    }
-    .button:hover { transform: translateY(-2px); border-color: #c6ff8380; }
-    .button-primary { background: var(--accent); border-color: var(--accent); color: #0b1710; }
-    .button-primary:hover { background: #d4ffa1; }
-    .button-outline { background: #ffffff06; color: var(--text); }
-    .button svg { width: 15px; height: 15px; stroke-width: 1.7; }
-    .menu-button { display: none; border: 1px solid var(--line); color: var(--text); background: transparent; border-radius: 8px; width: 41px; height: 41px; font-size: 22px; cursor: pointer; }
-    .hero {
-      position: relative; display: grid; grid-template-columns: minmax(0, 1.18fr) minmax(320px, .82fr);
-      gap: 7%; align-items: center; min-height: 685px; padding: 108px 0 112px;
-    }
-    .eyebrow { color: var(--accent); font-size: 11px; letter-spacing: .15em; text-transform: uppercase; display: flex; align-items: center; gap: 12px; }
-    .eyebrow::before { content: ""; width: 28px; height: 1px; background: var(--accent); }
-    .hero h1 { font-size: clamp(55px, 6.6vw, 100px); line-height: .99; margin: 24px 0 26px; font-weight: 760; letter-spacing: -.077em; }
-    .hero h1 .line { display: block; }
-    .hero h1 .highlight { color: var(--accent); }
-    .hero .lead { max-width: 590px; font-size: clamp(16px, 1.45vw, 19px); color: #b5c6c7; margin: 0; line-height: 1.78; }
-    .hero .lead strong { color: var(--text); font-weight: 650; }
-    .hero-cta { margin-top: 32px; display: flex; gap: 12px; flex-wrap: wrap; }
-    .hero-meta { display: flex; flex-wrap: wrap; gap: 20px; margin-top: 41px; color: var(--muted); font-size: 12px; }
-    .hero-meta span { display: inline-flex; align-items: center; gap: 9px; }
-    .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 15px #c6ff8377; }
-    .hero-art { position: relative; width: 100%; min-height: 490px; display: grid; place-items: center; isolation: isolate; perspective: 1000px; }
-    .hero-art::before { content: ""; position: absolute; width: 90%; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle, #a4ff9440 0, #4bc9ab1e 31%, transparent 66%); filter: blur(15px); z-index: -1; }
-    .hero-art::after { content: ""; position: absolute; width: 90%; aspect-ratio: 1; border: 1px dashed #94bdac36; border-radius: 50%; transform: rotate(-23deg) scaleY(.73); z-index: -1; }
-    .hero-sightline { position: absolute; inset: 7%; border: 1px solid #b6eab32b; border-radius: 50%; transform: rotate(25deg) scaleY(.83); }
-    .hero-sightline.secondary { inset: 15%; transform: rotate(-38deg) scaleY(.75); border-style: dashed; border-color: #9de2db4a; }
-    .hero-cube { position: relative; width: 236px; height: 236px; transform-style: preserve-3d; -webkit-transform-style: preserve-3d; animation: card-flip 18s infinite linear; }
-    .hero-face { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 15px; border: 1px solid #c6ff83b0; border-radius: 20px; background: linear-gradient(145deg, #23433ae8, #102322f3 58%, #183c34e9); box-shadow: inset 0 0 58px #a6eb8a22, 0 24px 42px #08110dbb, 0 0 30px #81f4ae13; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
-    .hero-face::before { content: ""; position: absolute; inset: 13px; border: 1px solid #c6ff833c; border-radius: 13px; pointer-events: none; }
-    .hero-face::after { content: ""; position: absolute; width: 5px; height: 5px; top: 25px; left: 25px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 13px #c6ff83; }
-    .hero-face.front { transform: translateZ(2px); }
-    .hero-face.back { transform: rotateY(180deg) translateZ(2px); }
-    .hero-face .builder-name { display: flex; align-items: center; justify-content: center; gap: 18px; color: var(--accent); font-size: 70px; font-weight: 800; line-height: 1; text-shadow: 0 0 35px #c6ff8350; }
-    .hero-face .builder-title { color: #e9f8df; font: 11px var(--mono); letter-spacing: .33em; padding-left: .33em; }
-    .hero-art:hover .hero-cube { animation-play-state: paused; }
-    .hero-float { position: absolute; z-index: 2; background: #111e21e8; border: 1px solid #80b5a357; box-shadow: 0 15px 35px #0007; backdrop-filter: blur(12px); border-radius: 9px; padding: 12px 15px; font: 10px var(--mono); color: #cad8d3; letter-spacing: .04em; animation: gentle-float 5s ease-in-out infinite alternate; }
-    .hero-float b { display: block; color: var(--accent); font-size: 11px; margin-bottom: 4px; font-weight: 650; }
-    .hero-float.one { top: 12%; right: 2%; transform: rotate(5deg); }
-    .hero-float.two { bottom: 18%; left: 0; animation-delay: -2s; }
-    .hero-annotation { position: absolute; bottom: 10px; right: 3%; color: #88a5a0; font: 10px var(--mono); letter-spacing: .13em; }
-    @keyframes card-flip { from { transform: rotateX(-8deg) rotateY(-22deg); } to { transform: rotateX(-8deg) rotateY(338deg); } }
-    @keyframes gentle-float { from { translate: 0 0; } to { translate: 0 -12px; } }
-    .proof-strip { padding: 26px 0 30px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: radial-gradient(circle at 45% 100%, #416f4a16, transparent 55%), #0e171b; }
-    .strip-heading { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin-bottom: 15px; font: 10px var(--mono); letter-spacing: .13em; color: #819d96; }
-    .strip-heading b { color: var(--accent); font-weight: 600; }
-    .proof-inner { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
-    .proof { position: relative; display: block; min-height: 183px; padding: 20px 24px 24px; border: 1px solid #345047; background: linear-gradient(145deg, #172a29, #101d23 75%); border-radius: 12px; overflow: hidden; transition: background .25s, border-color .25s, transform .25s, box-shadow .25s; }
-    .proof::after { content: ""; position: absolute; bottom: 0; left: 0; width: 0; height: 3px; background: var(--accent); transition: width .3s ease; }
-    .proof:hover, .proof:focus-visible { border-color: #9fcd83; background: linear-gradient(145deg, #1c352d, #14252b 75%); transform: translateY(-4px); box-shadow: 0 16px 36px #0005; }
-    .proof:hover::after, .proof:focus-visible::after { width: 100%; }
-    .proof small { display: block; color: #9db9aa; font: 10px var(--mono); letter-spacing: .13em; margin-bottom: 7px; }
-    .proof strong { display: block; color: var(--accent); font-size: 52px; font-variant-numeric: tabular-nums; letter-spacing: -.085em; line-height: 1.12; }
-    .proof .proof-title { display: block; color: #f2f8ee; font-size: 16px; font-weight: 700; letter-spacing: -.025em; margin: 4px 0 3px; }
-    .proof p { margin: 0; color: #a9bdb8; font-size: 11px; line-height: 1.5; }
-    .proof-icon { position: absolute; top: 17px; right: 18px; color: var(--accent); font: 20px var(--mono); opacity: .7; transition: transform .25s, opacity .25s; }
-    .proof:hover .proof-icon, .proof:focus-visible .proof-icon { transform: translate(3px, -3px); opacity: 1; }
-    .section { padding: 105px 0 0; }
-    .section-head { display: flex; justify-content: space-between; gap: 20px; align-items: end; margin-bottom: 38px; }
-    .section-no { display: inline-block; font-size: 11px; color: var(--accent); letter-spacing: .11em; margin-bottom: 13px; }
-    .section-head h2 { font-size: clamp(38px, 4.5vw, 62px); margin: 0; line-height: 1.08; letter-spacing: -.06em; }
-    .section-head > p { color: var(--muted); max-width: 400px; margin: 0; font-size: 14px; }
-    .feature-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
-    .feature-card { border: 1px solid #395348; border-radius: 20px; background: linear-gradient(160deg, #15272a, #0e1a20 75%); overflow: hidden; box-shadow: 0 20px 45px #0004; transition: border-color .3s, transform .3s, box-shadow .3s; }
-    .feature-card:hover, .feature-card:focus-within { border-color: #a4dc9980; transform: translateY(-6px); box-shadow: 0 30px 60px #0007; }
-    .feature-visual { height: 290px; overflow: hidden; position: relative; padding: 23px; display: flex; align-items: end; background: #08171d; }
-    .feature-visual img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 42%; transition: transform .65s ease; }
-    .feature-card:hover .feature-visual img, .feature-visual:focus-visible img { transform: scale(1.065); }
-    .feature-visual::after { content: ""; position: absolute; inset: 46% 0 0; background: linear-gradient(transparent, #061112ed); pointer-events: none; }
-    .visual-mark { position: relative; z-index: 2; font-family: var(--mono); font-size: 10px; padding: 9px 12px; border: 1px solid #ffffff50; border-radius: 30px; background: #061114a8; letter-spacing: .1em; }
-    .preview-hint { position: absolute; z-index: 2; top: 17px; right: 18px; display: inline-flex; align-items: center; gap: 8px; color: #e8f4e9; background: #102521d9; border: 1px solid #c6ff8380; border-radius: 24px; padding: 8px 11px; font: 10px var(--mono); font-weight: 650; backdrop-filter: blur(12px); }
-    .preview-hint::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 10px var(--accent); }
-    .preview-action { position: absolute; right: 24px; bottom: 23px; z-index: 2; border-radius: 30px; padding: 9px 12px; background: var(--accent); color: #0c1c15; font: 10px var(--mono); font-weight: 750; transition: transform .25s, box-shadow .25s; }
-    .feature-visual:hover .preview-action, .feature-visual:focus-visible .preview-action { transform: translate(2px,-2px); box-shadow: 0 8px 24px #c6ff8340; }
-    .feature-body { padding: 26px 29px 25px; }
-    .feature-meta { color: var(--accent); font: 10px var(--mono); letter-spacing: .1em; text-transform: uppercase; }
-    .feature-heading { display: flex; align-items: center; justify-content: space-between; gap: 14px; margin: 12px 0 13px; }
-    .feature-body h3 { font-size: 29px; line-height: 1.2; letter-spacing: -.04em; margin: 0; }
-    .feature-open { display: grid; place-items: center; flex: none; width: 44px; height: 44px; border: 1px solid #9ddb9866; border-radius: 50%; color: var(--accent); background: #c6ff8311; transition: background .25s, color .25s, transform .25s; }
-    .feature-open svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
-    .feature-open:hover, .feature-open:focus-visible { background: var(--accent); color: #0b1710; transform: rotate(45deg); }
-    .feature-body p { font-size: 14px; color: #aec1c0; margin: 0 0 21px; min-height: 96px; }
-    .tag-row { display: flex; flex-wrap: wrap; gap: 7px; margin: 0; }
-    .tag { border: 1px solid #35484a; padding: 5px 8px; color: #c2d1cd; font-size: 10px; border-radius: 5px; }
-    .text-link { display: inline-flex; gap: 9px; align-items: center; color: var(--accent); font: 11px var(--mono); font-weight: 600; transition: gap .2s; }
-    .text-link:hover { gap: 15px; }
-    .case-jump { display: inline-flex; align-items: center; gap: 9px; margin-top: 23px; padding: 5px 0; border: 0; background: transparent; color: var(--accent); font: 11px var(--mono); font-weight: 650; cursor: pointer; transition: gap .2s, color .2s; }
-    .case-jump:hover, .case-jump:focus-visible { gap: 15px; color: #e2ffb4; }
-    .case-studies { margin-top: 34px; }
-    .case-studies-head { display: flex; align-items: baseline; justify-content: space-between; gap: 18px; margin: 0 0 17px; }
-    .case-studies-head h3 { font-size: 25px; letter-spacing: -.04em; margin: 0; }
-    .case-studies-head p { max-width: 435px; margin: 0; color: var(--muted); font-size: 12px; }
-    .case-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 17px; align-items: start; }
-    .case-study { background: #101e21; border: 1px solid #395348; border-radius: 15px; overflow: hidden; transition: border-color .25s, background .25s; scroll-margin-top: 110px; }
-    .case-study:hover, .case-study[open] { border-color: #88c8938c; }
-    .case-study summary { display: grid; grid-template-columns: 1fr 36px; gap: 12px; align-items: center; min-height: 143px; padding: 23px 23px 24px; cursor: pointer; list-style: none; }
-    .case-study summary::-webkit-details-marker { display: none; }
-    .case-study summary:focus-visible { outline: 2px solid var(--accent); outline-offset: -3px; }
-    .case-kicker { display: block; color: var(--accent); font: 10px var(--mono); letter-spacing: .09em; margin-bottom: 12px; }
-    .case-study summary strong { display: block; font-size: 20px; line-height: 1.25; letter-spacing: -.035em; }
-    .case-study summary small { display: block; margin-top: 9px; color: #a9bdb8; line-height: 1.55; font-size: 12px; }
-    .case-plus { display: grid; place-items: center; width: 35px; height: 35px; border: 1px solid #668b73; border-radius: 50%; color: var(--accent); font-size: 22px; line-height: 1; transition: transform .25s, background .25s; }
-    .case-study[open] .case-plus { transform: rotate(45deg); background: #c6ff8316; }
-    .case-content { padding: 0 23px 25px; border-top: 1px solid #304940; }
-    .case-content h4 { color: var(--accent); font: 10px var(--mono); letter-spacing: .08em; margin: 23px 0 7px; }
-    .case-content p { color: #bed0c9; font-size: 13px; line-height: 1.78; margin: 0; }
-    .system-flow { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 12px 0 4px; }
-    .flow-step { border: 1px solid #426457; border-radius: 5px; padding: 7px 9px; color: #d4e6d7; background: #182b2a; font: 10px var(--mono); }
-    .flow-arrow { color: var(--accent); font-size: 14px; }
-    .project-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 17px; }
-    .project-card { background: #101b20; border: 1px solid var(--line); border-radius: 14px; padding: 25px; display: flex; flex-direction: column; min-height: 265px; transition: border-color .2s, transform .2s; }
-    .project-card:hover { transform: translateY(-3px); border-color: #86b9977a; }
-    .project-icon { display: grid; place-items: center; width: 41px; height: 41px; border: 1px solid #94be9860; background: #c6ff8312; color: var(--accent); border-radius: 9px; font: 20px var(--mono); font-weight: 700; }
-    .project-card h3 { font-size: 20px; margin: 21px 0 6px; letter-spacing: -.025em; }
-    .project-card p { margin: 0 0 20px; color: #9eb2b1; font-size: 13px; line-height: 1.65; }
-    .project-card .text-link { margin-top: auto; }
-    .project-card .small-stack { font: 10px var(--mono); color: #7e9a98; margin-bottom: 16px; }
-    .archive-intro { margin: 33px 0 18px; display: flex; gap: 18px; justify-content: space-between; align-items: center; flex-wrap: wrap; }
-    .archive-intro h3 { font-size: 23px; letter-spacing: -.04em; margin: 0; }
-    .filters { display: flex; gap: 7px; flex-wrap: wrap; }
-    .filter { color: #a1b6b3; border: 1px solid var(--line); background: transparent; padding: 8px 12px; border-radius: 6px; font-size: 10px; cursor: pointer; }
-    .filter[aria-pressed="true"] { color: #102018; background: var(--accent); border-color: var(--accent); }
-    .archive-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 11px; }
-    .archive-item { border: 1px solid #253439; border-radius: 10px; padding: 18px 21px; display: flex; gap: 12px; align-items: center; justify-content: space-between; transition: background .2s, border-color .2s; }
-    .archive-item:hover { border-color: #81bca77a; background: #14262a; }
-    .archive-item strong { display: block; font-size: 14px; }
-    .archive-item small { display: block; color: #92a5a7; margin-top: 3px; font-size: 11px; }
-    .archive-item > span { color: var(--accent); font-size: 20px; }
-    .archive-item[hidden] { display: none; }
-    .repo-insights { display: grid; grid-template-columns: minmax(220px, .72fr) minmax(0, 1.28fr); gap: 38px; margin-top: 50px; padding: 32px; border: 1px solid #345248; border-radius: 18px; background: radial-gradient(circle at 7% 7%, #b3ff8514, transparent 55%), linear-gradient(145deg, #142529, #0d191e); }
-    .repo-overview { display: flex; flex-direction: column; align-items: flex-start; }
-    .repo-overview .section-no { margin-bottom: 3px; }
-    .repo-count { color: var(--accent); font-size: clamp(76px, 9vw, 115px); line-height: 1.05; font-variant-numeric: tabular-nums; letter-spacing: -.09em; }
-    .repo-overview h3 { font-size: 20px; letter-spacing: -.035em; margin: 0 0 14px; }
-    .repo-overview p { font-size: 12px; color: #99b1ad; max-width: 250px; margin: 0 0 26px; }
-    .repo-actions { margin-top: auto; display: flex; flex-wrap: wrap; gap: 10px 17px; }
-    .language-chart { border-left: 1px solid #345047; padding-left: 37px; }
-    .language-chart h3 { font-size: 19px; letter-spacing: -.035em; margin: 0 0 18px; }
-    .language-row { color: #c5d7d1; border: 1px solid transparent; background: transparent; display: grid; grid-template-columns: minmax(148px, 1fr) minmax(65px, 1.2fr) 26px; align-items: center; gap: 12px; width: 100%; padding: 10px 8px; text-align: left; border-radius: 8px; cursor: pointer; font: 12px var(--mono); transition: background .2s, border-color .2s, color .2s; }
-    .language-row:hover, .language-row:focus-visible, .language-row[aria-pressed="true"] { background: #b9ff8811; border-color: #a1d78b5c; color: #f1ffec; }
-    .language-track { display: block; height: 9px; border-radius: 20px; background: #31463e; overflow: hidden; }
-    .language-fill { display: block; width: var(--share); height: 100%; border-radius: inherit; background: linear-gradient(90deg, #7cbaab, var(--accent)); transform-origin: left; transform: scaleX(0); transition: transform .9s cubic-bezier(.2, .75, .15, 1); }
-    .repo-insights.visible .language-fill { transform: scaleX(1); }
-    .language-row b { text-align: right; font-size: 13px; color: var(--accent); font-variant-numeric: tabular-nums; }
-    .language-detail { color: #cde5d7; min-height: 20px; font-size: 11px; margin: 16px 0 7px; }
-    .language-source { font: 10px var(--mono); color: #819b94; }
-    .jobs { position: relative; padding-left: 46px; border-top: 1px solid var(--line); }
-    .jobs-track, .jobs-progress { position: absolute; left: 7px; top: 43px; width: 3px; border-radius: 5px; pointer-events: none; }
-    .jobs-track { bottom: 43px; background: #29443c; }
-    .jobs-progress { height: 0; max-height: calc(100% - 86px); background: var(--accent); box-shadow: 0 0 18px #c6ff8370; transition: height .09s linear; }
-    .job { position: relative; display: grid; grid-template-columns: 245px minmax(0, 1fr); gap: 50px; padding: 34px 0; border-bottom: 1px solid var(--line); }
-    .job::before { content: ""; position: absolute; top: 42px; left: -46px; width: 17px; height: 17px; border: 3px solid #507565; border-radius: 50%; background: var(--bg); z-index: 1; transition: border-color .2s, background .2s, box-shadow .2s; }
-    .job.is-active::before { border-color: var(--accent); background: #86c94c; box-shadow: 0 0 20px #c6ff8360; }
-    .job-date { font: 12px var(--mono); color: var(--accent); }
-    .job-location { display: block; font: 11px var(--mono); color: #7f9696; margin-top: 7px; }
-    .job h3 { font-size: 22px; margin: 0; line-height: 1.3; letter-spacing: -.03em; }
-    .job h4 { font-size: 14px; color: #a5b9b6; margin: 5px 0 14px; font-weight: 450; }
-    .job ul { padding-left: 19px; margin: 0; color: #bacac7; font-size: 14px; display: grid; gap: 6px; }
-    .job li::marker { color: var(--accent); }
-    .orbital-layout { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(285px, .8fr); gap: 25px; align-items: center; }
-    .orbit-scene { position: relative; width: min(100%, 660px); aspect-ratio: 1; margin: 0 auto; isolation: isolate; }
-    .orbit-scene::before { content: ""; position: absolute; inset: 16%; background: radial-gradient(circle, #afecad20, transparent 70%); filter: blur(35px); z-index: -1; }
-    .orbital-ring { position: absolute; left: 50%; top: 50%; border: 1px solid #5a796754; border-radius: 50%; transform: translate(-50%, -50%); }
-    .orbital-ring.one { width: 36%; aspect-ratio: 1; }
-    .orbital-ring.two { width: 64%; aspect-ratio: 1; border-style: dashed; }
-    .orbital-ring.three { width: 82%; aspect-ratio: 1; }
-    .orbit-sun { position: absolute; left: 50%; top: 50%; width: 124px; height: 124px; padding: 12px; border: 1px solid var(--accent); border-radius: 50%; background: radial-gradient(circle at 28% 20%, #3c6842, #15231f 65%); box-shadow: 0 0 48px #b6ff8952, inset 0 0 34px #c6ff8316; transform: translate(-50%, -50%); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; z-index: 2; text-align: center; color: var(--accent); }
-    .orbit-sun strong { font: 12px var(--mono); letter-spacing: .06em; }
-    .orbit-sun small { font: 8px var(--mono); letter-spacing: .05em; color: #bcd9c0; line-height: 1.35; }
-    .orbit-track { position: absolute; left: 50%; top: 50%; aspect-ratio: 1; animation: orbital-spin 25s linear infinite; }
-    .orbit-track.one { width: 36%; animation-duration: 22s; }
-    .orbit-track.two { width: 64%; animation-duration: 34s; animation-direction: reverse; animation-delay: -8s; }
-    .orbit-track.three { width: 82%; animation-duration: 45s; animation-delay: -15s; }
-    .orbit-node { position: absolute; transform: translate(-50%, -50%); white-space: nowrap; }
-    .orbit-node.top { left: 50%; top: 0; }
-    .orbit-node.bottom { left: 50%; top: 100%; }
-    .orbit-node.right { left: 100%; top: 50%; }
-    .orbit-node.left { left: 0; top: 50%; }
-    .orbit-node.upper-right { left: 85.36%; top: 14.64%; }
-    .orbit-node.lower-left { left: 14.64%; top: 85.36%; }
-    .orbit-chip { display: flex; align-items: center; gap: 8px; padding: 10px 13px; border: 1px solid #54726a; background: #09161df0; border-radius: 7px; color: #e4f3e8; font: 11px var(--mono); box-shadow: 0 8px 18px #0007; white-space: nowrap; cursor: pointer; animation: orbital-counter 25s linear infinite; transition: border-color .2s, background .2s, box-shadow .2s; }
-    .orbit-chip::before { content: ""; width: 6px; height: 6px; flex: none; border-radius: 50%; background: var(--accent); box-shadow: 0 0 12px #c6ff838c; }
-    .orbit-chip:hover, .orbit-chip:focus-visible, .orbit-chip.is-highlighted { position: relative; z-index: 6; border-color: var(--accent); background: #234035; box-shadow: 0 0 24px #c6ff8340; }
-    .orbit-track:focus-within, .orbit-track:hover { z-index: 5; }
-    .orbit-track.three .orbit-chip { padding: 9px 10px; font-size: 10px; }
-    .orbit-track.one .orbit-chip { animation-duration: 22s; }
-    .orbit-track.two .orbit-chip { animation-duration: 34s; animation-direction: reverse; animation-delay: -8s; }
-    .orbit-track.three .orbit-chip { animation-duration: 45s; animation-delay: -15s; }
-    .orbit-scene:hover .orbit-track, .orbit-scene:hover .orbit-chip, .orbit-scene:focus-within .orbit-track, .orbit-scene:focus-within .orbit-chip { animation-play-state: paused; }
-    .orbit-spark { position: absolute; width: 3px; height: 3px; border-radius: 50%; background: var(--accent-2); box-shadow: 0 0 12px #9de2db95; animation: star-twinkle 2.8s ease-in-out infinite alternate; }
-    .orbit-spark.a { top: 16%; left: 20%; }.orbit-spark.b { top: 26%; right: 8%; animation-delay: -1.4s; }.orbit-spark.c { bottom: 17%; right: 23%; animation-delay: -.7s; }
-    .orbit-hint { display: flex; justify-content: center; align-items: center; gap: 9px; min-height: 32px; color: #9db8ae; font: 10px var(--mono); letter-spacing: .04em; text-align: center; }
-    .orbit-hint i { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 10px #c6ff8370; }
-    @keyframes star-twinkle { from { opacity: .22; scale: .5; } to { opacity: 1; scale: 1.7; } }
-    @keyframes orbital-spin { from { transform: translate(-50%, -50%) rotate(0); } to { transform: translate(-50%, -50%) rotate(360deg); } }
-    @keyframes orbital-counter { from { transform: rotate(0); } to { transform: rotate(-360deg); } }
-    .skill-legend { display: grid; gap: 12px; }
-    .toolbox { background: #111d22; border: 1px solid var(--line); border-radius: 12px; padding: 19px 22px; }
-    .toolbox { transition: border-color .2s, transform .2s, background .2s; }
-    .toolbox:hover { transform: translateX(4px); border-color: #6c9b70; background: #17272a; }
-    .toolbox .eyebrow-small { color: var(--accent); font-size: 10px; letter-spacing: .09em; }
-    .toolbox h3 { font-size: 17px; margin: 9px 0 7px; }
-    .toolbox p { font-size: 13px; line-height: 1.85; margin: 0; color: #a8bcb8; }
-    .toolbox p strong { color: #e4f3e8; font-weight: 650; }
-    .about-grid { display: grid; grid-template-columns: 1.2fr .8fr; gap: 65px; padding: 37px 0 0; border-top: 1px solid var(--line); }
-    .about-grid p { color: #b1c3c0; font-size: 16px; line-height: 1.9; margin: 0 0 17px; }
-    .about-grid strong { color: var(--text); font-weight: 600; }
-    .education { border: 1px solid var(--line); border-radius: 14px; overflow: hidden; align-self: start; }
-    .education h3 { margin: 0; padding: 18px 20px; font: 12px var(--mono); color: var(--accent); border-bottom: 1px solid var(--line); background: #122026; }
-    .edu-item { padding: 20px; border-bottom: 1px solid var(--line); }
-    .edu-item:last-child { border-bottom: 0; }
-    .edu-item strong { display: block; font-size: 15px; }
-    .edu-item small { display: block; color: #a2b5b3; font-size: 12px; margin-top: 4px; }
-    .edu-item .grade { color: var(--accent); font: 11px var(--mono); margin-top: 11px; }
-    .certification-card {
-      display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .85fr);
-      align-items: center; gap: clamp(20px, 4vw, 52px); padding: clamp(20px, 4vw, 42px);
-      border: 1px solid var(--line); border-radius: 14px; background: #122026;
-    }
-    .certification-card h3 { margin: 10px 0 16px; font-size: clamp(24px, 3vw, 36px); line-height: 1.15; letter-spacing: -.035em; }
-    .certification-issuer { color: var(--accent); font-size: 12px; }
-    .certification-dates { margin: 0 0 22px; color: var(--muted); font-size: 13px; }
-    .certification-preview { display: block; border-radius: 8px; overflow: hidden; }
-    .certification-preview img { display: block; width: 100%; height: auto; }
-    .contact-section { padding: 110px 0 75px; }
-    .contact-panel { border: 1px solid #5c816b70; border-radius: 18px; padding: clamp(36px, 6vw, 74px); background: radial-gradient(circle at 90% 8%, #89c3a327, transparent 36%), linear-gradient(130deg, #15272b, #0e1b22); position: relative; overflow: hidden; }
-    .contact-panel::after { content: "AJ"; position: absolute; font-size: 250px; font-weight: 800; letter-spacing: -.13em; color: #d8ffae08; right: 3%; top: -95px; pointer-events: none; }
-    .contact-panel h2 { font-size: clamp(42px, 5vw, 70px); letter-spacing: -.065em; line-height: 1.04; max-width: 750px; margin: 15px 0 20px; position: relative; }
-    .contact-panel p { max-width: 610px; color: #aebfbc; font-size: 16px; margin: 0 0 28px; position: relative; }
-    .contact-actions { display: flex; gap: 11px; flex-wrap: wrap; position: relative; }
-    .site-footer { border-top: 1px solid var(--line); padding: 28px 0 42px; }
-    .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; font: 11px var(--mono); color: #8ea2a0; }
-    .footer-links { display: flex; gap: 22px; }
-    .footer-links a:hover { color: var(--accent); }
-    .reveal { opacity: 0; transform: translateY(18px); transition: opacity .65s ease, transform .65s ease; }
-    .reveal.visible { opacity: 1; transform: none; }
-    @media (max-width: 1060px) {
-      .nav { gap: 15px; }
-      .hero { gap: 4%; grid-template-columns: minmax(0, 1fr) minmax(300px, .82fr); }
-      .hero h1 { font-size: clamp(54px, 6.6vw, 75px); }
-      .proof { padding: 22px 18px; }
-      .orbital-layout { grid-template-columns: 1fr; }
-      .skill-legend { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    }
-    @media (max-width: 800px) {
-      .container { width: min(calc(100% - 38px), var(--container)); }
-      .header-inner { min-height: 70px; }
-      .menu-button { display: block; }
-      .header-actions .button { display: none; }
-      .nav {
-        display: none; position: absolute; top: 69px; left: 0; right: 0; padding: 22px 20px;
-        background: #0b1519; border-bottom: 1px solid var(--line); flex-direction: column; align-items: stretch; gap: 20px;
-        font-size: 13px;
-      }
-      .nav.open { display: flex; }
-      .hero { grid-template-columns: 1fr; padding: 77px 0 80px; min-height: 0; }
-      .hero h1 { font-size: clamp(54px, 11vw, 86px); }
-      .hero-art { max-width: 540px; min-height: 450px; margin: 30px auto 0; }
-      .feature-grid { grid-template-columns: 1fr; }
-      .case-grid { grid-template-columns: 1fr; }
-      .case-study summary { min-height: 0; }
-      .project-grid { grid-template-columns: repeat(2, 1fr); }
-      .section { padding-top: 76px; }
-      .section-head { flex-direction: column; align-items: start; }
-      .proof strong { font-size: 46px; }
-      .repo-insights { grid-template-columns: 1fr; gap: 26px; }
-      .repo-overview p { max-width: 100%; }
-      .language-chart { border-left: none; border-top: 1px solid #345047; padding: 25px 0 0; }
-      .job { grid-template-columns: 175px 1fr; gap: 20px; }
-      .about-grid { grid-template-columns: 1fr; gap: 20px; }
-      .certification-card { grid-template-columns: 1fr; }
-    }
-    @media (max-width: 560px) {
-      .hero h1 { font-size: clamp(46px, 12vw, 64px); }
-      .hero .lead { font-size: 15px; }
-      .hero-meta { gap: 13px; }
-      .hero-art { min-height: 340px; margin-top: 32px; }
-      .hero-cube { scale: .68; }
-      .hero-float { font-size: 8px; padding: 8px 10px; }
-      .hero-float b { font-size: 9px; }
-      .proof-inner { grid-template-columns: 1fr; }
-      .proof { min-height: 0; padding: 20px 21px; }
-      .repo-insights { padding: 23px 17px; }
-      .language-row { grid-template-columns: minmax(125px, 1fr) minmax(52px, 1fr) 20px; gap: 8px; font-size: 10px; padding: 10px 4px; }
-      .feature-open { width: 40px; height: 40px; }
-      .feature-visual { height: 210px; }
-      .feature-body { padding: 22px; }
-      .feature-body p { min-height: auto; }
-      .case-studies-head { flex-direction: column; gap: 7px; }
-      .case-study summary { padding: 20px; }
-      .case-content { padding: 0 20px 22px; }
-      .project-grid, .archive-grid, .skill-legend { grid-template-columns: 1fr; }
-      .jobs { padding-left: 38px; }
-      .job { grid-template-columns: 1fr; gap: 11px; padding: 28px 0; }
-      .job::before { left: -38px; top: 34px; }
-      .orbit-scene { width: min(100%, 420px); aspect-ratio: auto; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; padding: 240px 0 0; }
-      .orbital-ring { top: 117px; }
-      .orbital-ring.one { width: 112px; }
-      .orbital-ring.two { width: 180px; }
-      .orbital-ring.three { width: 225px; }
-      .orbit-sun { top: 117px; width: 92px; height: 92px; font-size: 10px; }
-      .orbit-track { display: contents; animation: none; }
-      .orbit-node { position: static; transform: none; white-space: normal; min-width: 0; }
-      .orbit-chip, .orbit-track.three .orbit-chip { width: 100%; height: 100%; min-height: 41px; justify-content: center; gap: 6px; padding: 8px 6px; font-size: 10px; white-space: normal; animation: none; text-align: center; }
-      .orbit-sun strong { font-size: 10px; }
-      .orbit-sun small { font-size: 7px; }
-      .section-head h2 { font-size: 40px; }
-      .contact-panel { padding: 29px 24px; }
-      .contact-panel h2 { font-size: 41px; }
-      .footer-inner { flex-direction: column; align-items: start; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
-      .reveal { opacity: 1; transform: none; }
-      .language-fill { transform: none; }
-    }
-  </style>
+  <link rel="canonical" href="https://arshit.growthgrid.studio/">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Arshit Jolapara","alternateName":"Aarshit Jolapara","jobTitle":"Software Engineer","url":"https://arshit.growthgrid.studio/","address":{"@type":"PostalAddress","addressLocality":"Ahmedabad","addressCountry":"IN"},"alumniOf":"Nirma University","knowsAbout":["React","Next.js","TypeScript","Node.js","Three.js"],"sameAs":["https://github.com/Aarshit-33","https://www.linkedin.com/in/aarshitjolapara/","https://leetcode.com/jaarshit/"]}</script>
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preload" href="fonts/rubik-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <style>.pin[data-pin=lamp]{left:53.16%;top:70.11%}.pin[data-pin=monitor]{left:65.09%;top:34.57%}.pin[data-pin=laptop]{left:84.22%;top:48.22%}.pin[data-pin=shelf]{left:82.61%;top:17.76%}.pin[data-pin=about]{left:54.63%;top:18.48%}.pin[data-pin=drawer]{left:89.72%;top:68.63%}.pin[data-pin=mug]{left:77.75%;top:57.63%}
+@media(max-width:1023px){.pin[data-pin=lamp]{left:21.45%;top:86.82%}.pin[data-pin=monitor]{left:44.30%;top:56.52%}.pin[data-pin=laptop]{left:76.60%;top:69.01%}.pin[data-pin=shelf]{left:74.72%;top:41.83%}.pin[data-pin=about]{left:28.42%;top:42.61%}.pin[data-pin=drawer]{left:82.95%;top:87.29%}.pin[data-pin=mug]{left:64.09%;top:77.08%}}
+@media(max-width:599px){.pin[data-pin=lamp]{left:12.41%;top:79.88%}.pin[data-pin=monitor]{left:41.04%;top:59.91%}.pin[data-pin=laptop]{left:80.75%;top:68.22%}.pin[data-pin=shelf]{left:78.54%;top:50.19%}.pin[data-pin=about]{left:21.82%;top:50.72%}.pin[data-pin=drawer]{left:87.94%;top:80.30%}.pin[data-pin=mug]{left:65.08%;top:73.54%}}</style>
+  <script>try{if(localStorage.getItem('lights')==='off')document.documentElement.classList.add('night')}catch(e){}</script>
+  <script type="module" src="js/main.js"></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="#top" aria-label="Arshit Jolapara, back to top">
-        <span class="brand-mark">AJ</span>
-        <span>Arshit Jolapara<small>SOFTWARE ENGINEER</small></span>
-      </a>
-      <nav class="nav" id="primary-nav" aria-label="Main navigation">
-        <a href="#work">WORK</a><a href="#experience">EXPERIENCE</a><a href="#skills">SKILLS</a><a href="#about">ABOUT</a><a href="#certifications">CERTIFICATIONS</a><a href="#contact">CONTACT</a>
-      </nav>
-      <div class="header-actions">
-        <a class="button button-outline" href="Aarshit-Jolapara-Resume.pdf" target="_blank" rel="noopener">RESUME <span aria-hidden="true">↗</span></a>
-        <button class="menu-button" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav">☰</button>
-      </div>
-    </div>
+  <a class="skip" href="#work">Skip to content</a>
+  <span class="top-mark" aria-hidden="true"></span>
+  <canvas id="desk" aria-hidden="true"></canvas>
+
+  <header class="top">
+    <a class="name" href="#top">Arshit Jolapara</a>
+    <nav class="links" aria-label="Main navigation"><a href="#work">Work</a><a href="#career">Career</a><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+    <button class="icon sound" id="sound" type="button" aria-pressed="true" aria-label="Sound">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 19V5L7.5 9.5Z"/><path class="waves" d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.8 7.8 0 0 1 0 11"/><path class="mute" d="m16 9.5 5 5M21 9.5l-5 5"/></svg>
+    </button>
+    <button class="icon lights" id="lights" type="button" aria-pressed="false" aria-label="Night mode">
+      <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.4M17.6 17.6 19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></svg>
+    </button>
+    <a class="btn" href="Aarshit-Jolapara-Resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
   </header>
 
-  <main id="main">
-    <div id="top" class="container">
-      <section class="hero" aria-labelledby="hero-title">
-        <div>
-          <div class="eyebrow">Software Engineer · Ahmedabad, India</div>
-          <h1 id="hero-title"><span class="line">Building</span><span class="line">what <span class="highlight">works.</span></span></h1>
-          <p class="lead">I'm <strong>Arshit Jolapara</strong>, a frontend and full-stack engineer. I built and deployed GrowthGrid Studio's animated 3D site and Xconcile's CMS-driven production website. I work across React, Next.js, TypeScript, APIs, databases, and deployment.</p>
-          <div class="hero-cta">
-            <a href="#work" class="button button-primary">EXPLORE MY WORK <span aria-hidden="true">↘</span></a>
-            <a href="mailto:aarshitjolapara11@gmail.com" class="button button-outline">GET IN TOUCH <span aria-hidden="true">↗</span></a>
-          </div>
-          <div class="hero-meta">
-            <span><i class="dot" aria-hidden="true"></i> Open to software engineering roles</span>
-            <span>Frontend / Full-stack / Product</span>
-          </div>
-        </div>
-        <div class="hero-art" role="img" aria-label="A two-sided rotating card showing spaced letters A J and the word Builder on both sides, with technology labels">
-          <div class="hero-sightline" aria-hidden="true"></div>
-          <div class="hero-sightline secondary" aria-hidden="true"></div>
-          <div class="hero-cube" aria-hidden="true">
-            <div class="hero-face front"><strong class="builder-name"><span>A</span><span>J</span></strong><span class="builder-title">BUILDER</span></div>
-            <div class="hero-face back"><strong class="builder-name"><span>A</span><span>J</span></strong><span class="builder-title">BUILDER</span></div>
-          </div>
-          <div class="hero-float one" aria-hidden="true"><b>FRONTEND / EXPERIENCE</b>React · Next.js · Motion</div>
-          <div class="hero-float two" aria-hidden="true"><b>FULL-STACK / DELIVERY</b>APIs · CMS · Deployment</div>
-          <span class="hero-annotation">A J / BUILDER / 2026</span>
-        </div>
-      </section>
-    </div>
-
-    <div class="proof-strip" aria-label="Engineering highlights">
-      <div class="container">
-        <div class="strip-heading"><b>FIELD NOTES / THE WORK</b><span>REAL NUMBERS FROM SHIPPED WORK</span></div>
-        <div class="proof-inner">
-          <a class="proof" href="#work"><small>01 / REAL-WORLD REACH</small><strong>1,500+</strong><span class="proof-title">Page views after launch</span><p>Xconcile drew 500+ visitors in its first 10 days.</p><i class="proof-icon" aria-hidden="true">↗</i></a>
-          <a class="proof" href="#experience"><small>02 / PERFORMANCE</small><strong>~50%</strong><span class="proof-title">Faster image loading</span><p>Improvement from Cloudinary integration at Datacare.</p><i class="proof-icon" aria-hidden="true">↗</i></a>
-          <a class="proof" href="#experience"><small>03 / DELIVERY SPEED</small><strong>2.5</strong><span class="proof-title">Weeks to CI/CD setup</span><p>Built Dev, UAT, and production pipelines at MAQ.</p><i class="proof-icon" aria-hidden="true">↗</i></a>
-        </div>
+  <main>
+    <section class="hero" id="top" data-view="hero" data-tab="top">
+      <div class="stage">
+        <picture class="still hero-still"><source media="(max-width:599px)" srcset="assets/desk/hero-m-day.webp" width="780" height="1688"><source media="(max-width:1023px)" srcset="assets/desk/hero-t-day.webp" width="1200" height="1406"><img src="assets/desk/hero-day.webp" width="1440" height="900" alt="A 3D desk with a monitor showing GrowthGrid Studio, a laptop showing Xconcile, a shelf of books named after technologies, and an open drawer of project folders" fetchpriority="high"></picture>
+        <nav class="pins" aria-label="Things on the desk">
+          <a class="pin" data-pin="about" href="#about">About me</a>
+          <a class="pin" data-pin="shelf" href="#toolbox">Toolbox</a>
+          <a class="pin" data-pin="monitor" href="#work">GrowthGrid Studio</a>
+          <a class="pin" data-pin="laptop" href="#xconcile">Xconcile</a>
+          <a class="pin" data-pin="mug" href="#contact">Say hello</a>
+          <a class="pin" data-pin="drawer" href="#projects">Projects</a>
+          <span class="hint" data-pin="lamp" aria-hidden="true">Click the lamp</span>
+        </nav>
       </div>
-    </div>
-
-    <section class="section container" id="work" aria-labelledby="work-title">
-      <div class="section-head reveal">
-        <div><span class="section-no">01 / SELECTED WORK</span><h2 id="work-title">Things I've shipped.</h2></div>
-        <p>Two production sites, followed by tools and applications I've built or contributed to. The source for client work stays private.</p>
+      <div class="intro">
+        <h1>Hi, I'm Arshit. Welcome to my desk.</h1>
+        <p>I'm a frontend and full-stack engineer. Everything here is something I've built, used or earned.</p>
+        <div class="cta"><a class="btn hot" href="#work">Look around</a><a class="btn soft" href="#quick" aria-haspopup="dialog">Short on time?</a></div>
       </div>
-      <div class="feature-grid">
-        <article class="feature-card reveal">
-          <a class="feature-visual growth" href="https://growthgrid.studio/" target="_blank" rel="noopener noreferrer" aria-label="Open the live GrowthGrid homepage">
-            <img src="assets/growthgrid-home.jpg" alt="Actual GrowthGrid Studio homepage featuring its animated green 3D landscape and headline" width="1920" height="1000" loading="lazy" decoding="async">
-            <span class="visual-mark">3D / MOTION / CMS</span><span class="preview-hint">LIVE WEBSITE</span><span class="preview-action">EXPLORE SITE ↗</span>
-          </a>
-          <div class="feature-body">
-            <span class="feature-meta">Production website · Freelance agency project</span>
-            <div class="feature-heading"><h3>GrowthGrid Studio</h3><a class="feature-open" href="https://growthgrid.studio/" target="_blank" rel="noopener noreferrer" aria-label="Visit the GrowthGrid live website"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></div>
-            <p>Designed, built, and deployed an animated software agency website. Three.js visuals and GSAP motion sit alongside a custom MongoDB-backed CMS that lets editors change the site's content without code changes. Hosted on Vercel.</p>
-            <div class="tag-row"><span class="tag">Next.js</span><span class="tag">Three.js</span><span class="tag">GSAP</span><span class="tag">MongoDB</span><span class="tag">Custom CMS</span></div>
-            <button class="case-jump" type="button" data-case-target="case-growthgrid" aria-label="Read the GrowthGrid engineering case study">HOW I BUILT IT <span aria-hidden="true">↘</span></button>
-          </div>
-        </article>
-        <article class="feature-card reveal">
-          <a class="feature-visual xconcile" href="https://xconcile.com/" target="_blank" rel="noopener noreferrer" aria-label="Open the live Xconcile homepage">
-            <img src="assets/xconcile-home.jpg" alt="Actual Xconcile homepage with dark blue hero, green typography, and accounting services navigation" width="1920" height="1000" loading="lazy" decoding="async">
-            <span class="visual-mark">PRODUCTION / SANITY CMS</span><span class="preview-hint">LIVE WEBSITE</span><span class="preview-action">EXPLORE SITE ↗</span>
-          </a>
-          <div class="feature-body">
-            <span class="feature-meta">Production website · Independent project</span>
-            <div class="feature-heading"><h3>Xconcile</h3><a class="feature-open" href="https://xconcile.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit the Xconcile live website"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></div>
-            <p>Built a production-grade Next.js and TypeScript website with reusable templates and Sanity CMS schemas. Added dynamic sitemap behavior, caching/revalidation, Calendly and Zoho Chat integrations, and deployed on Vercel. Recorded 500+ visitors and 1,500+ page views in the first 10 days.</p>
-            <div class="tag-row"><span class="tag">Next.js 16</span><span class="tag">TypeScript</span><span class="tag">Sanity</span><span class="tag">Tailwind CSS</span><span class="tag">Vercel</span></div>
-            <button class="case-jump" type="button" data-case-target="case-xconcile" aria-label="Read the Xconcile engineering case study">HOW I BUILT IT <span aria-hidden="true">↘</span></button>
-          </div>
-        </article>
-      </div>
-
-      <div class="case-studies">
-        <div class="case-studies-head reveal"><h3>Under the hood.</h3><p>The engineering decisions behind two production websites.</p></div>
-        <div class="case-grid">
-          <details class="case-study reveal" id="case-growthgrid">
-            <summary><span><span class="case-kicker">01 / GROWTHGRID STUDIO</span><strong>Making 3D motion feel lighter.</strong><small>Complex hero visuals, loading strategy, and a fully editable CMS.</small></span><span class="case-plus" aria-hidden="true">+</span></summary>
-            <div class="case-content">
-              <h4>THE CHALLENGE</h4>
-              <p>The 3D hero used large models. Fetching everything at once made the initial load heavier and delayed when visitors could use the page.</p>
-              <h4>HOW I APPROACHED IT</h4>
-              <p>I simplified visuals with mathematical, procedural geometry where possible, added a designed loading sequence, and faded models in and out. I also removed models that were no longer needed on screen to keep the experience responsive.</p>
-              <h4>THE STACK</h4>
-              <div class="system-flow" aria-label="GrowthGrid architecture"><span class="flow-step">Next.js site</span><span class="flow-arrow" aria-hidden="true">+</span><span class="flow-step">Three.js / GSAP</span><span class="flow-arrow" aria-hidden="true">↔</span><span class="flow-step">Custom CMS</span><span class="flow-arrow" aria-hidden="true">↔</span><span class="flow-step">MongoDB</span></div>
-              <h4>DELIVERY</h4>
-              <p>I built and deployed the site on Vercel, with a MongoDB-backed CMS that lets editors update site content without code changes.</p>
-            </div>
-          </details>
-          <details class="case-study reveal" id="case-xconcile">
-            <summary><span><span class="case-kicker">02 / XCONCILE</span><strong>Keeping CMS content and cache in sync.</strong><small>Sanity publishing, webhook-driven revalidation, and reusable pages.</small></span><span class="case-plus" aria-hidden="true">+</span></summary>
-            <div class="case-content">
-              <h4>THE CHALLENGE</h4>
-              <p>CMS edits needed to appear on the live website without letting cached content become stale.</p>
-              <h4>HOW I APPROACHED IT</h4>
-              <p>I connected Sanity publishing events to Next.js cache revalidation using webhooks. Content schemas and reusable templates made editing consistent across the production site.</p>
-              <h4>CONTENT UPDATE FLOW</h4>
-              <div class="system-flow" aria-label="Xconcile content update flow"><span class="flow-step">Sanity publish</span><span class="flow-arrow" aria-hidden="true">→</span><span class="flow-step">Webhook</span><span class="flow-arrow" aria-hidden="true">→</span><span class="flow-step">Next.js revalidation</span><span class="flow-arrow" aria-hidden="true">→</span><span class="flow-step">Updated content</span></div>
-              <h4>DELIVERY &amp; REACH</h4>
-              <p>Deployed on Vercel with a dynamic sitemap, Zoho Chat, and Calendly. The site recorded 500+ visitors and 1,500+ page views in its first 10 days.</p>
-            </div>
-          </details>
-        </div>
-      </div>
-
-      <div class="section-head reveal" style="margin-top:68px">
-        <div><span class="section-no">02 / ENGINEERING PROJECTS</span><h2>Built & explored.</h2></div>
-        <p>Tools, APIs, interfaces, and AI experiments. These repositories show different parts of how I work.</p>
-      </div>
-      <div class="project-grid">
-        <article class="project-card reveal"><div class="project-icon">{ }</div><h3>API Mock CLI</h3><p>OpenAPI-driven mock HTTP server with schema-based response modes, latency simulation, spec validation, HAR recording/replay, and seeded output. Collaborative project.</p><div class="small-stack">TYPESCRIPT · NODE.JS · OPENAPI</div><a class="text-link" href="https://github.com/Aarshit-33/API_Mock_CLI" target="_blank" rel="noopener noreferrer">VIEW REPOSITORY ↗</a></article>
-        <article class="project-card reveal"><div class="project-icon">✦</div><h3>CLEAR</h3><p>Capture unstructured thoughts and turn them into a daily focus list. Includes a background task processor and optional AI task extraction with a fallback.</p><div class="small-stack">TYPESCRIPT · CLIENT/SERVER · GEMINI API</div><a class="text-link" href="https://github.com/Aarshit-33/clear" target="_blank" rel="noopener noreferrer">VIEW REPOSITORY ↗</a></article>
-        <article class="project-card reveal"><div class="project-icon">↗</div><h3>Nexus Business</h3><p>Accounting dashboard for employee records, expenses, vendors, customers, invoices, sales, and payment tracking.</p><div class="small-stack">REACT · EXPRESS · MONGODB</div><a class="text-link" href="https://github.com/Aarshit-33/Nexus-Business" target="_blank" rel="noopener noreferrer">VIEW REPOSITORY ↗</a></article>
-        <article class="project-card reveal"><div class="project-icon">AI</div><h3>AI Quizzer</h3><p>Quiz-generation experiment with separate authentication, quiz, and AI services, including a Docker Compose setup for development.</p><div class="small-stack">NODE.JS · PYTHON · OPENAI API</div><a class="text-link" href="https://github.com/Aarshit-33/AI-Quizzer" target="_blank" rel="noopener noreferrer">VIEW REPOSITORY ↗</a></article>
-        <article class="project-card reveal"><div class="project-icon">▤</div><h3>Smart Document Assistant</h3><p>Document question-answering prototype for PDF, DOCX, and PPTX files using parsing, embeddings, FAISS retrieval, and a Gradio interface.</p><div class="small-stack">PYTHON · FAISS · MISTRAL · GRADIO</div><a class="text-link" href="https://github.com/Aarshit-33/Smart-Document-Assistant" target="_blank" rel="noopener noreferrer">VIEW REPOSITORY ↗</a></article>
-        <article class="project-card reveal"><div class="project-icon">◎</div><h3>PixelCrypt</h3><p>Team project exploring two approaches to hiding and recovering text inside images through pixel-level steganography.</p><div class="small-stack">PYTHON · FLASK · OPENCV</div><a class="text-link" href="https://github.com/Aarshit-33/PixelCrypt" target="_blank" rel="noopener noreferrer">VIEW REPOSITORY ↗</a></article>
-      </div>
-
-      <div class="archive-intro reveal">
-        <h3>More from GitHub</h3>
-        <div class="filters" aria-label="Filter projects">
-          <button class="filter" type="button" data-filter="all" aria-pressed="true">ALL</button>
-          <button class="filter" type="button" data-filter="apps" aria-pressed="false">APPS</button>
-          <button class="filter" type="button" data-filter="earlier" aria-pressed="false">EARLIER / DATA</button>
-        </div>
-      </div>
-      <div class="archive-grid">
-        <a class="archive-item reveal" data-category="apps" href="https://github.com/Aarshit-33/EchoMeet" target="_blank" rel="noopener noreferrer"><div><strong>EchoMeet</strong><small>Meeting-platform backend and auth-service exploration</small></div><span aria-hidden="true">↗</span></a>
-        <a class="archive-item reveal" data-category="apps" href="https://github.com/Aarshit-33/Money-Maven" target="_blank" rel="noopener noreferrer"><div><strong>Money Maven</strong><small>Early personal/shared-expense tracker concept</small></div><span aria-hidden="true">↗</span></a>
-        <a class="archive-item reveal" data-category="apps" href="https://github.com/Aarshit-33/NewsWave" target="_blank" rel="noopener noreferrer"><div><strong>NewsWave</strong><small>Responsive React news reader with light/dark themes</small></div><span aria-hidden="true">↗</span></a>
-        <a class="archive-item reveal" data-category="earlier" href="https://github.com/Aarshit-33/LMS" target="_blank" rel="noopener noreferrer"><div><strong>Learning Management System</strong><small>Institute, faculty, and student dashboards</small></div><span aria-hidden="true">↗</span></a>
-        <a class="archive-item reveal" data-category="earlier" href="https://github.com/Aarshit-33/Sanjivani-Medical" target="_blank" rel="noopener noreferrer"><div><strong>Sanjivani Medical</strong><small>WordPress/WooCommerce e-commerce project</small></div><span aria-hidden="true">↗</span></a>
-        <a class="archive-item reveal" data-category="earlier" href="https://github.com/Aarshit-33/AeroPrice-Flight_Fare_Prediction" target="_blank" rel="noopener noreferrer"><div><strong>AeroPrice</strong><small>Flight-fare prediction notebook</small></div><span aria-hidden="true">↗</span></a>
-        <a class="archive-item reveal" data-category="earlier" href="https://github.com/Aarshit-33/AutoPulse-Car_Sales_Performance_Dashboard" target="_blank" rel="noopener noreferrer"><div><strong>AutoPulse</strong><small>Power BI car-sales performance dashboard</small></div><span aria-hidden="true">↗</span></a>
-      </div>
-      <p style="margin-top:24px"><a class="text-link" href="https://github.com/Aarshit-33?tab=repositories" target="_blank" rel="noopener noreferrer">BROWSE ALL PUBLIC REPOSITORIES <span aria-hidden="true">↗</span></a></p>
-      <div class="repo-insights reveal" id="github-stats">
-        <div class="repo-overview">
-          <span class="section-no">GITHUB / BY THE NUMBERS</span>
-          <strong class="repo-count">22</strong>
-          <h3>Public repositories</h3>
-          <p>A look at the code I've made public, grouped by the primary language GitHub reports for each repository.</p>
-          <div class="repo-actions"><a class="text-link" href="https://github.com/Aarshit-33?tab=repositories" target="_blank" rel="noopener noreferrer">GITHUB ↗</a><a class="text-link" href="https://leetcode.com/jaarshit/" target="_blank" rel="noopener noreferrer">LEETCODE PROFILE ↗</a></div>
-        </div>
-        <div class="language-chart" role="group" aria-label="Distribution of 22 public GitHub repositories grouped by primary language">
-          <h3>What's in my public codebase</h3>
-          <button class="language-row" type="button" aria-pressed="false" data-detail="9 repositories: 6 primarily JavaScript and 3 TypeScript."><span>JavaScript / TypeScript</span><span class="language-track"><i class="language-fill" style="--share:100%"></i></span><b>9</b></button>
-          <button class="language-row" type="button" aria-pressed="false" data-detail="4 repositories: 2 primarily Python and 2 Jupyter Notebook."><span>Python / Notebooks</span><span class="language-track"><i class="language-fill" style="--share:44.44%"></i></span><b>4</b></button>
-          <button class="language-row" type="button" aria-pressed="false" data-detail="3 repositories have PHP as their primary language."><span>PHP</span><span class="language-track"><i class="language-fill" style="--share:33.33%"></i></span><b>3</b></button>
-          <button class="language-row" type="button" aria-pressed="false" data-detail="3 repositories: 2 primarily HTML and 1 CSS."><span>HTML / CSS</span><span class="language-track"><i class="language-fill" style="--share:33.33%"></i></span><b>3</b></button>
-          <button class="language-row" type="button" aria-pressed="false" data-detail="3 public repositories have no primary language reported by GitHub."><span>Unclassified</span><span class="language-track"><i class="language-fill" style="--share:33.33%"></i></span><b>3</b></button>
-          <p class="language-detail" id="language-detail" aria-live="polite">Tap a language to explore its count.</p>
-          <small class="language-source">Public GitHub repository snapshot · 27 Nov 2026 · Bars scaled to largest group</small>
-        </div>
-      </div>
+      <p class="open-to">Open to software engineering roles</p>
     </section>
 
-    <section class="section container" id="experience" aria-labelledby="experience-title">
-      <div class="section-head reveal">
-        <div><span class="section-no">03 / EXPERIENCE</span><h2 id="experience-title">Work history.</h2></div>
-        <p>Product delivery, enterprise web development, and practical AI-system evaluation.</p>
-      </div>
-      <div class="jobs" aria-label="Professional experience timeline">
-        <div class="jobs-track" aria-hidden="true"></div><div class="jobs-progress" aria-hidden="true"></div>
-        <article class="job reveal"><div><span class="job-date">FEB — NOV 2026</span><span class="job-location">Ahmedabad, India</span></div><div><h3>Associate Software Engineer</h3><h4>Infocusp Innovations</h4><ul><li>Designed prompts and manually evaluated AI-generated mobile apps for UI, functionality, API integrations, and cloud database behavior.</li><li>Reviewed agent execution traces, reported recurring failures, and made <strong>5+ targeted agent skill-file changes</strong>.</li><li>Tested voice/text-driven mobile assistant workflows and contributed to an internal tournament tool using Python and React.</li></ul></div></article>
-        <article class="job reveal"><div><span class="job-date">JUL 2025 — JAN 2026</span><span class="job-location">Noida, India</span></div><div><h3>Software Engineer 1</h3><h4>MAQ Software</h4><ul><li>Built reusable React components from Figma as part of a four-site Angular-to-Power Pages migration, including a gallery with filtering and sorting.</li><li>Researched feature parity, built Power Pages POCs, and connected the UI to existing Azure Functions while reviewing PRs and coordinating with the client.</li><li>Independently set up Azure DevOps CI/CD pipelines for Dev, UAT, and production in about 2.5 weeks, then maintained the workflows.</li></ul></div></article>
-        <article class="job reveal"><div><span class="job-date">JAN — JUN 2025</span><span class="job-location">Noida, India</span></div><div><h3>Associate Software Engineer Intern</h3><h4>MAQ Software</h4><ul><li>Created Power BI reports for enterprise learning analytics, using DAX and Power Query M with prepared data.</li><li>Integrated reports into a Power Pages vendor portal, maintained daily report refreshes, and investigated alert failures.</li></ul></div></article>
-        <article class="job reveal"><div><span class="job-date">SUMMER 2024</span><span class="job-location">Ahmedabad, India</span></div><div><h3>Full-Stack Developer Intern</h3><h4>Datacare Softech</h4><ul><li>Built 18+ reusable React components across 3+ pages and connected Node.js/Express REST APIs.</li><li>Worked with MongoDB and Cloudinary to support data and image-upload flows.</li></ul></div></article>
-      </div>
-    </section>
-
-    <section class="section container" id="skills" aria-labelledby="skills-title">
-      <div class="section-head reveal">
-        <div><span class="section-no">04 / TOOLBOX</span><h2 id="skills-title">What I work with.</h2></div>
-        <p>Technologies I've used in work, client projects, and personal builds.</p>
-      </div>
-      <div class="orbital-layout">
-        <div class="orbit-module">
-          <div class="orbit-scene reveal" role="group" aria-label="Interactive orbit of tools and technologies; hover, focus, or tap a planet to explore">
-            <div class="orbital-ring one" aria-hidden="true"></div><div class="orbital-ring two" aria-hidden="true"></div><div class="orbital-ring three" aria-hidden="true"></div>
-            <div class="orbit-spark a" aria-hidden="true"></div><div class="orbit-spark b" aria-hidden="true"></div><div class="orbit-spark c" aria-hidden="true"></div>
-            <div class="orbit-sun"><strong id="orbit-core">CORE TECH</strong><small id="orbit-caption">SELECT A PLANET</small></div>
-            <div class="orbit-track one">
-              <div class="orbit-node top"><button class="orbit-chip" type="button" data-orbit-title="React" data-orbit-detail="Reusable React interfaces and components">React / JS</button></div>
-              <div class="orbit-node bottom"><button class="orbit-chip" type="button" data-orbit-title="Next.js" data-orbit-detail="TypeScript, routing, and production web apps">Next.js / TS</button></div>
-            </div>
-            <div class="orbit-track two">
-              <div class="orbit-node right"><button class="orbit-chip" type="button" data-orbit-title="Node.js" data-orbit-detail="Express services and REST API integrations">Node.js / Express</button></div>
-              <div class="orbit-node left"><button class="orbit-chip" type="button" data-orbit-title="Databases" data-orbit-detail="PostgreSQL, Prisma, and MongoDB">SQL / MongoDB</button></div>
-              <div class="orbit-node top"><button class="orbit-chip" type="button" data-orbit-title="Sanity CMS" data-orbit-detail="Content schemas and live CMS-driven sites">Sanity / CMS</button></div>
-              <div class="orbit-node bottom"><button class="orbit-chip" type="button" data-orbit-title="FastAPI" data-orbit-detail="Python services and API development">Python / FastAPI</button></div>
-            </div>
-            <div class="orbit-track three">
-              <div class="orbit-node top"><button class="orbit-chip" type="button" data-orbit-title="Motion" data-orbit-detail="Three.js experiences and GSAP animation">Three.js / GSAP</button></div>
-              <div class="orbit-node bottom"><button class="orbit-chip" type="button" data-orbit-title="DevOps" data-orbit-detail="Git and Azure DevOps pipelines">Git / Azure DevOps</button></div>
-              <div class="orbit-node left"><button class="orbit-chip" type="button" data-orbit-title="Delivery" data-orbit-detail="Vercel hosting and CI/CD deployments">Vercel / CI/CD</button></div>
-              <div class="orbit-node right"><button class="orbit-chip" type="button" data-orbit-title="AI tools" data-orbit-detail="OpenAI APIs and hands-on agent evaluation">AI / APIs</button></div>
-              <div class="orbit-node upper-right"><button class="orbit-chip" type="button" data-orbit-title="Docker" data-orbit-detail="Docker and Compose for local multi-service development (basics)">Docker / Compose</button></div>
-              <div class="orbit-node lower-left"><button class="orbit-chip" type="button" data-orbit-title="Cloud basics" data-orbit-detail="Foundational AWS usage alongside Vercel and Azure delivery">AWS / Cloud</button></div>
-            </div>
-          </div>
-          <p class="orbit-hint" aria-live="polite"><i aria-hidden="true"></i><span id="orbit-hint-text">HOVER, FOCUS OR TAP A PLANET TO EXPLORE</span></p>
-        </div>
-        <div class="skill-legend" aria-label="Additional technologies">
-          <div class="toolbox reveal"><span class="eyebrow-small">01 / UI</span><h3>Frontend</h3><p>React, Next.js, TypeScript, JavaScript, Tailwind CSS, MUI, HTML/CSS, Three.js, GSAP</p></div>
-          <div class="toolbox reveal"><span class="eyebrow-small">02 / SERVICES</span><h3>Backend & data</h3><p>Node.js, Express, REST APIs, <strong>Python, FastAPI</strong>, PostgreSQL, Prisma, MongoDB</p></div>
-          <div class="toolbox reveal"><span class="eyebrow-small">03 / DELIVERY</span><h3>CMS & DevOps</h3><p>Sanity, custom CMS, <strong>Docker & Compose (basic)</strong>, Vercel, Azure DevOps, Git, CI/CD, AWS fundamentals</p></div>
-          <div class="toolbox reveal"><span class="eyebrow-small">04 / EXPLORATION</span><h3>AI & tooling</h3><p>OpenAI API, document retrieval, agent evaluation, prompt testing, Power BI, DAX, Power Query</p></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section container" id="about" aria-labelledby="about-title">
-      <div class="section-head reveal">
-        <div><span class="section-no">05 / ABOUT & RESUME</span><h2 id="about-title">A bit about me.</h2></div>
-        <p>What I care about in engineering, and the background behind the work.</p>
-      </div>
-      <div class="about-grid">
-        <div class="reveal">
-          <p>I enjoy turning ideas into software people can actually use. My strongest area is <strong>frontend and full-stack web development</strong>, especially building reusable React interfaces, connecting APIs, and taking projects through deployment.</p>
-          <p>At MAQ Software I worked on enterprise migration and CI/CD; at Infocusp I learned to look closely at how AI systems fail. Outside work, projects like Xconcile and GrowthGrid have given me hands-on experience delivering real websites end to end.</p>
-          <p>I'm looking for software engineering teams where I can keep building, contribute across the product, and grow deeper in backend, systems, and AI engineering.</p>
-          <div class="hero-cta" style="margin-top:25px">
-            <a href="Aarshit-Jolapara-Resume.pdf" class="button button-primary" target="_blank" rel="noopener">VIEW RESUME PDF <span aria-hidden="true">↗</span></a>
-            <a href="https://leetcode.com/jaarshit/" class="button button-outline" target="_blank" rel="noopener noreferrer">LEETCODE <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-        <aside class="education reveal" aria-label="Education">
-          <h3>EDUCATION</h3>
-          <div class="edu-item"><strong>Nirma University</strong><small>B.Tech, Computer Science & Engineering · 2022–2025</small><div class="grade">CGPA 7.51 / 10</div></div>
-          <div class="edu-item"><strong>Darshan Institute</strong><small>Diploma, Computer Engineering · 2019–2022</small><div class="grade">CGPA 9.65 / 10</div></div>
-          <div class="edu-item"><strong>Smart India Hackathon 2023</strong><small>College-level 3rd place among 90 teams</small></div>
-        </aside>
-      </div>
-    </section>
-
-    <section class="section container" id="certifications" aria-labelledby="certifications-title">
-      <div class="section-head">
-        <h2 id="certifications-title">Certifications</h2>
-      </div>
-      <article class="certification-card">
-        <div>
-          <span class="certification-issuer mono">ANTHROPIC</span>
-          <h3>Claude Certified Developer - Foundations</h3>
-          <p class="certification-dates">Issued <time datetime="2026-12-04">4 Dec 2026</time> · Expires <time datetime="2027-12-04">4 Dec 2027</time></p>
-          <a class="button button-outline" href="https://www.credly.com/badges/be0deb84-2872-4385-ba56-eb27f411e2ec" target="_blank" rel="noopener noreferrer">VERIFY ON CREDLY <span aria-hidden="true">↗</span></a>
-        </div>
-        <a class="certification-preview" href="assets/claude-certified-developer-foundations.webp" target="_blank" rel="noopener">
-          <img src="assets/claude-certified-developer-foundations.webp" width="2048" height="1582" loading="lazy" alt="View Arshit Jolapara’s Claude Certified Developer - Foundations certificate">
-        </a>
+    <section class="stop" id="work" data-view="monitor" data-tab="work">
+      <picture class="still"><source media="(max-width:1023px)" srcset="assets/desk/monitor-m-day.webp" width="780" height="640"><img src="assets/desk/monitor-day.webp" width="1440" height="820" alt="GrowthGrid Studio on the desk monitor" loading="lazy" decoding="async"></picture>
+      <article class="card">
+        <h2>GrowthGrid Studio</h2>
+        <p>An animated software agency website. Three.js visuals and GSAP motion sit alongside a custom CMS that lets editors change content without code.</p>
+        <p class="stack">Next.js, Three.js, GSAP, MongoDB</p>
+        <details><summary>How I made 3D feel lighter <svg class="ch" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div>
+          <p>The hero used large models. Fetching everything at once made the first load heavier and delayed when visitors could use the page.</p>
+          <p>I replaced models with procedural geometry where possible, added a designed loading sequence, faded models in and out, and removed the ones no longer on screen.</p>
+          <p>It runs on Vercel, with a MongoDB-backed CMS for all site content.</p></div></details>
+        <div class="cta"><a class="btn" href="https://growthgrid.studio/" target="_blank" rel="noopener noreferrer">Visit GrowthGrid <svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
       </article>
     </section>
 
-    <section class="contact-section container" id="contact" aria-labelledby="contact-title">
-      <div class="contact-panel reveal">
-        <span class="section-no">06 / CONTACT</span>
-        <h2 id="contact-title">Have something worth building?</h2>
-        <p>I'm open to frontend, full-stack, and software engineering opportunities. If there's a role, project, or technical conversation that makes sense, I'd like to hear about it.</p>
-        <div class="contact-actions">
-          <a class="button button-primary" href="mailto:aarshitjolapara11@gmail.com">EMAIL ME <span aria-hidden="true">↗</span></a>
-          <a class="button button-outline" href="https://www.linkedin.com/in/aarshitjolapara/" target="_blank" rel="noopener noreferrer">LINKEDIN <span aria-hidden="true">↗</span></a>
-          <a class="button button-outline" href="https://github.com/Aarshit-33" target="_blank" rel="noopener noreferrer">GITHUB <span aria-hidden="true">↗</span></a>
+    <section class="stop right" id="xconcile" data-view="laptop" data-tab="work">
+      <picture class="still"><source media="(max-width:1023px)" srcset="assets/desk/laptop-m-day.webp" width="780" height="640"><img src="assets/desk/laptop-day.webp" width="1440" height="820" alt="Xconcile on the laptop" loading="lazy" decoding="async"></picture>
+      <article class="card">
+        <h2>Xconcile</h2>
+        <p>A production website with reusable templates and Sanity CMS. It drew 500+ visitors and 1,500+ page views in its first 10 days.</p>
+        <p class="stack">Next.js 16, TypeScript, Sanity, Tailwind CSS</p>
+        <details><summary>How I kept content in sync <svg class="ch" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div>
+          <p>CMS edits needed to appear on the live site without cached pages going stale.</p>
+          <p>I connected Sanity publishing events to Next.js cache revalidation with webhooks, so a publish refreshes only what changed. Shared schemas and templates keep editing consistent.</p>
+          <p>It also has a dynamic sitemap, Zoho Chat and Calendly, and is deployed on Vercel.</p></div></details>
+        <div class="cta"><a class="btn" href="https://xconcile.com/" target="_blank" rel="noopener noreferrer">Visit Xconcile <svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+      </article>
+    </section>
+
+    <section class="stop right" id="career" data-view="notes" data-tab="career">
+      <picture class="still"><source media="(max-width:1023px)" srcset="assets/desk/notes-m-day.webp" width="780" height="460"><img src="assets/desk/notes-day.webp" width="1440" height="820" alt="Notes pinned to the wall: 1,500+ page views, about 50% faster images, CI/CD set up in 2.5 weeks" loading="lazy" decoding="async"></picture>
+      <article class="card wide">
+        <h2>Career so far</h2>
+        <ol class="jobs">
+          <li><p class="when">Feb – Nov 2026</p><h3>Associate Software Engineer</h3><p class="where">Infocusp Innovations, Ahmedabad</p><p>Evaluated AI-generated mobile apps for UI, functionality and API integrations, reviewed agent execution traces, and made 5+ targeted agent skill-file changes.</p></li>
+          <li><p class="when">Jul 2025 – Jan 2026</p><h3>Software Engineer 1</h3><p class="where">MAQ Software, Noida</p><p>Built reusable React components for a four-site Angular-to-Power Pages migration, and independently set up Dev, UAT and production pipelines in about 2.5 weeks.</p></li>
+          <li><p class="when">Jan – Jun 2025</p><h3>Associate Software Engineer Intern</h3><p class="where">MAQ Software, Noida</p><p>Created Power BI reports for enterprise learning analytics and integrated them into a vendor portal.</p></li>
+          <li><p class="when">Summer 2024</p><h3>Full-Stack Developer Intern</h3><p class="where">Datacare Softech, Ahmedabad</p><p>Built 18+ reusable React components, connected Node.js and Express REST APIs, and made images load about 50% faster with Cloudinary.</p></li>
+        </ol>
+      </article>
+    </section>
+
+    <section class="stop right" id="toolbox" data-view="shelf" data-tab="career">
+      <picture class="still"><source media="(max-width:1023px)" srcset="assets/desk/shelf-m-day.webp" width="780" height="560"><img src="assets/desk/shelf-day.webp" width="1440" height="820" alt="A shelf of books named React, Next.js, TypeScript, Node.js, Three.js, MongoDB, Python and Docker" loading="lazy" decoding="async"></picture>
+      <article class="card">
+        <h2>Toolbox</h2>
+        <dl class="skills">
+          <div><dt>Frontend</dt><dd><span data-skill="React">React</span>, <span data-skill="Next.js">Next.js</span>, <span data-skill="TypeScript">TypeScript</span>, JavaScript, Tailwind CSS, MUI, <span data-skill="Three.js">Three.js</span>, GSAP</dd></div>
+          <div><dt>Backend &amp; data</dt><dd><span data-skill="Node.js">Node.js</span>, Express, REST APIs, <span data-skill="Python">Python</span>, FastAPI, PostgreSQL, Prisma, <span data-skill="MongoDB">MongoDB</span></dd></div>
+          <div><dt>CMS &amp; DevOps</dt><dd>Sanity, custom CMS, <span data-skill="Docker">Docker</span> (basic), Vercel, Azure DevOps, Git, CI/CD, AWS fundamentals</dd></div>
+          <div><dt>AI &amp; tooling</dt><dd>OpenAI API, document retrieval, agent evaluation, prompt testing, Power BI, DAX</dd></div>
+        </dl>
+      </article>
+    </section>
+
+    <section class="stop right" id="projects" data-view="drawer" data-tab="projects">
+      <picture class="still"><source media="(max-width:1023px)" srcset="assets/desk/drawer-m-day.webp" width="780" height="640"><img src="assets/desk/drawer-day.webp" width="1440" height="820" alt="An open desk drawer with one folder per project" loading="lazy" decoding="async"></picture>
+      <article class="card wide">
+        <h2>Project drawer</h2>
+        <ul class="list">
+          <li><a data-project href="https://github.com/Aarshit-33/API_Mock_CLI" target="_blank" rel="noopener noreferrer"><span><b>API Mock CLI</b><small>Collaborative project. OpenAPI-driven mock HTTP server with latency simulation, spec validation and HAR replay.</small></span><svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+          <li><a data-project href="https://github.com/Aarshit-33/clear" target="_blank" rel="noopener noreferrer"><span><b>CLEAR</b><small>Turns unstructured thoughts into a daily focus list, with optional AI task extraction.</small></span><svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+          <li><a data-project href="https://github.com/Aarshit-33/Nexus-Business" target="_blank" rel="noopener noreferrer"><span><b>Nexus Business</b><small>Accounting dashboard for expenses, vendors, invoices and payments.</small></span><svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+          <li><a data-project href="https://github.com/Aarshit-33/AI-Quizzer" target="_blank" rel="noopener noreferrer"><span><b>AI Quizzer</b><small>Quiz generation with separate auth, quiz and AI services.</small></span><svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+          <li><a data-project href="https://github.com/Aarshit-33/Smart-Document-Assistant" target="_blank" rel="noopener noreferrer"><span><b>Smart Document Assistant</b><small>Question answering over PDF, DOCX and PPTX files.</small></span><svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+          <li><a data-project href="https://github.com/Aarshit-33/PixelCrypt" target="_blank" rel="noopener noreferrer"><span><b>PixelCrypt</b><small>Team project. Hides and recovers text inside images with steganography.</small></span><svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="solid" data-tab="projects">
+      <div class="wrap">
+        <div>
+          <h2>More on GitHub</h2>
+          <p>22 public repositories, mostly JavaScript, TypeScript and Python.</p>
+          <div class="cta"><a class="btn soft" href="https://github.com/Aarshit-33?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub <svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a><a class="btn soft" href="https://leetcode.com/jaarshit/" target="_blank" rel="noopener noreferrer">LeetCode <svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
         </div>
+        <ul class="list two">
+          <li><a href="https://github.com/Aarshit-33/EchoMeet" target="_blank" rel="noopener noreferrer"><span><b>EchoMeet</b><small>Meeting-platform backend and auth service</small></span><svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+          <li><a href="https://github.com/Aarshit-33/Money-Maven" target="_blank" rel="noopener noreferrer"><span><b>Money Maven</b><small>Shared-expense tracker concept</small></span><svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+          <li><a href="https://github.com/Aarshit-33/NewsWave" target="_blank" rel="noopener noreferrer"><span><b>NewsWave</b><small>React news reader with light and dark themes</small></span><svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+          <li><a href="https://github.com/Aarshit-33/LMS" target="_blank" rel="noopener noreferrer"><span><b>Learning Management System</b><small>Institute, faculty and student dashboards</small></span><svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+          <li><a href="https://github.com/Aarshit-33/Sanjivani-Medical" target="_blank" rel="noopener noreferrer"><span><b>Sanjivani Medical</b><small>WooCommerce medical store</small></span><svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+          <li><a href="https://github.com/Aarshit-33/AeroPrice-Flight_Fare_Prediction" target="_blank" rel="noopener noreferrer"><span><b>AeroPrice</b><small>Flight-fare prediction notebook</small></span><svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+          <li><a href="https://github.com/Aarshit-33/AutoPulse-Car_Sales_Performance_Dashboard" target="_blank" rel="noopener noreferrer"><span><b>AutoPulse</b><small>Power BI car-sales dashboard</small></span><svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+        </ul>
       </div>
+    </section>
+
+    <section class="stop" id="about" data-view="about" data-tab="contact" data-link="about">
+      <picture class="still"><source media="(max-width:1023px)" srcset="assets/desk/about-m-day.webp" width="780" height="560"><img src="assets/desk/about-day.webp" width="1440" height="820" alt="A graduation cap, a third-place trophy and a framed Claude Certified Developer certificate" loading="lazy" decoding="async"></picture>
+      <article class="card">
+        <h2>About me</h2>
+        <p>I enjoy turning ideas into software people can actually use, from reusable React interfaces through to deployment. I'm looking for a team where I can keep building and grow deeper in backend, systems and AI engineering.</p>
+        <dl class="earned">
+          <div><dt>Claude Certified Developer – Foundations</dt><dd>Anthropic, issued 4 Dec 2026, expires 4 Dec 2027</dd></div>
+          <div><dt>B.Tech, Computer Science &amp; Engineering</dt><dd>Nirma University, 2022–2025. CGPA 7.51 / 10</dd></div>
+          <div><dt>Diploma, Computer Engineering</dt><dd>Darshan Institute, 2019–2022. CGPA 9.65 / 10</dd></div>
+          <div><dt>Smart India Hackathon 2023</dt><dd>College-level 3rd place among 90 teams</dd></div>
+        </dl>
+        <div class="cta"><a class="btn" href="https://www.credly.com/badges/be0deb84-2872-4385-ba56-eb27f411e2ec" target="_blank" rel="noopener noreferrer">Verify certificate <svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+      </article>
+    </section>
+
+    <section class="stop contact" id="contact" data-view="mug" data-tab="contact">
+      <picture class="still"><source media="(max-width:1023px)" srcset="assets/desk/mug-m-day.webp" width="780" height="1688"><img src="assets/desk/mug-day.webp" width="1440" height="820" alt="A mug of coffee on the desk" loading="lazy" decoding="async"></picture>
+      <article class="card">
+        <h2>Coffee? Let's talk.</h2>
+        <p>I'm open to frontend, full-stack and software engineering roles.</p>
+        <p class="mail">aarshitjolapara11@gmail.com</p>
+        <div class="cta"><a class="btn hot" href="mailto:aarshitjolapara11@gmail.com">Email me</a><button class="btn copy" type="button" data-copy="aarshitjolapara11@gmail.com" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 9h11v11H9zM5 15H4V4h11v1"/></svg><span aria-live="polite">Copy email</span></button><a class="btn" href="https://www.linkedin.com/in/aarshitjolapara/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="btn" href="https://github.com/Aarshit-33" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+      </article>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <span>© <span id="year">2026</span> ARSHIT JOLAPARA · BUILT WITH CARE</span>
-      <div class="footer-links"><a href="#top">BACK TO TOP ↑</a><a href="mailto:aarshitjolapara11@gmail.com">EMAIL</a><a href="https://github.com/Aarshit-33" target="_blank" rel="noopener noreferrer">GITHUB</a></div>
+  <p class="toast" role="status"></p>
+  <dialog id="reward" aria-labelledby="reward-title">
+    <h2 id="reward-title">You found everything</h2>
+    <p>All 17 surprises on the desk. That's the kind of attention to detail I like working with.</p>
+    <div class="cta"><a class="btn hot" href="#contact">Say hello</a><button class="btn" type="button">Keep playing</button></div>
+  </dialog>
+
+  <dialog id="quick" aria-labelledby="quick-title">
+    <div class="q-head">
+      <div>
+        <h2 id="quick-title">Arshit Jolapara</h2>
+        <p>Software engineer with 1.5 years of full-stack experience. Based in Ahmedabad, India, and open to frontend, full-stack and software engineering roles.</p>
+      </div>
+      <button class="icon" type="button" data-close aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
     </div>
-  </footer>
+    <div class="q-body">
+      <section>
+        <h3>Launched</h3>
+        <p><a href="https://xconcile.com/" target="_blank" rel="noopener noreferrer">Xconcile</a>. Built independently: 27 pages on Next.js and Sanity, with 1,500+ page views in the first 10 days.</p>
+        <p><a href="https://growthgrid.studio/" target="_blank" rel="noopener noreferrer">GrowthGrid Studio</a>. An animated agency site with Three.js, GSAP and its own CMS.</p>
+      </section>
+      <section>
+        <h3>Main skills</h3>
+        <p>React, Next.js and TypeScript in front. Node.js, Express, Python and FastAPI behind. PostgreSQL and MongoDB for data.</p>
+        <p>CI/CD with Azure DevOps, and apps built on LLMs.</p>
+      </section>
+      <section>
+        <h3>Experience</h3>
+        <ul>
+          <li><b>Infocusp Innovations</b> Feb – Nov 2026</li>
+          <li><b>MAQ Software</b> Jan 2025 – Jan 2026</li>
+          <li><b>Datacare Softech</b> Summer 2024</li>
+        </ul>
+      </section>
+      <section>
+        <h3>Credentials</h3>
+        <ul>
+          <li><b>B.Tech, Computer Science</b> Nirma University, 2025</li>
+          <li><b>Claude Certified Developer</b> Foundations, 2026</li>
+          <li><b>LeetCode</b> 1,924 contest rating</li>
+        </ul>
+      </section>
+    </div>
+    <div class="cta"><a class="btn hot" href="Aarshit-Jolapara-Resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a><button class="btn copy" type="button" data-copy="aarshitjolapara11@gmail.com" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 9h11v11H9zM5 15H4V4h11v1"/></svg><span aria-live="polite">Copy email</span></button><a class="btn" href="https://www.linkedin.com/in/aarshitjolapara/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
+  </dialog>
+
+  <footer><span>© <span id="year">2026</span> Arshit Jolapara</span><a href="#top">Back to the desk</a></footer>
+
+  <nav class="tabs" aria-label="Sections">
+    <a href="#top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9h20M4 9v11M20 9v11M14 9v5h6"/></svg>Desk</a>
+    <a href="#work"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v12H3zM8 20h8M12 16v4"/></svg>Work</a>
+    <a href="#career"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h18v12H3zM9 8V4h6v4"/></svg>Career</a>
+    <a href="#projects"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h7l2 3h9v11H3z"/></svg>Projects</a>
+    <a href="#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v13H3zM3 7l9 7 9-7"/></svg>Contact</a>
+  </nav>
   <script>
-    (function () {
-      "use strict";
-      var year = document.getElementById("year");
-      if (year) year.textContent = String(new Date().getFullYear());
-
-      var menuButton = document.querySelector(".menu-button");
-      var navigation = document.getElementById("primary-nav");
-      if (menuButton && navigation) {
-        menuButton.addEventListener("click", function () {
-          var open = navigation.classList.toggle("open");
-          menuButton.setAttribute("aria-expanded", String(open));
-          menuButton.setAttribute("aria-label", open ? "Close navigation" : "Open navigation");
-          menuButton.textContent = open ? "×" : "☰";
-        });
-        navigation.querySelectorAll("a").forEach(function (link) {
-          link.addEventListener("click", function () {
-            navigation.classList.remove("open");
-            menuButton.setAttribute("aria-expanded", "false");
-            menuButton.setAttribute("aria-label", "Open navigation");
-            menuButton.textContent = "☰";
-          });
-        });
-      }
-
-      var filterButtons = document.querySelectorAll("[data-filter]");
-      var archiveItems = document.querySelectorAll("[data-category]");
-      filterButtons.forEach(function (button) {
-        button.addEventListener("click", function () {
-          var filter = button.getAttribute("data-filter");
-          filterButtons.forEach(function (other) {
-            other.setAttribute("aria-pressed", String(other === button));
-          });
-          archiveItems.forEach(function (item) {
-            item.hidden = filter !== "all" && item.getAttribute("data-category") !== filter;
-          });
-        });
-      });
-
-      var languageRows = document.querySelectorAll(".language-row");
-      var languageDetail = document.getElementById("language-detail");
-      if (languageDetail) {
-        languageRows.forEach(function (row) {
-          row.addEventListener("click", function () {
-            languageRows.forEach(function (other) { other.setAttribute("aria-pressed", String(other === row)); });
-            languageDetail.textContent = row.getAttribute("data-detail");
-          });
-        });
-      }
-
-      document.querySelectorAll("[data-case-target]").forEach(function (button) {
-        button.addEventListener("click", function () {
-          var study = document.getElementById(button.getAttribute("data-case-target"));
-          if (!study) return;
-          study.open = true;
-          study.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
-        });
-      });
-
-      var elements = document.querySelectorAll(".reveal");
-      if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-        var observer = new IntersectionObserver(function (entries) {
-          entries.forEach(function (entry) {
-            if (entry.isIntersecting) {
-              entry.target.classList.add("visible");
-              observer.unobserve(entry.target);
-            }
-          });
-        }, { threshold: 0.06, rootMargin: "0px 0px 80px 0px" });
-        elements.forEach(function (element) { observer.observe(element); });
-      } else {
-        elements.forEach(function (element) { element.classList.add("visible"); });
-      }
-
-      var orbitScene = document.querySelector(".orbit-scene");
-      var orbitName = document.getElementById("orbit-core");
-      var orbitCaption = document.getElementById("orbit-caption");
-      var orbitHint = document.getElementById("orbit-hint-text");
-      if (orbitScene && orbitName && orbitCaption && orbitHint) {
-        var orbitChips = Array.prototype.slice.call(orbitScene.querySelectorAll(".orbit-chip"));
-        var showOrbit = function (chip) {
-          orbitName.textContent = chip ? chip.getAttribute("data-orbit-title") : "CORE TECH";
-          orbitCaption.textContent = chip ? "IN MY TOOLBOX" : "SELECT A PLANET";
-          orbitHint.textContent = chip ? chip.getAttribute("data-orbit-detail") : "HOVER, FOCUS OR TAP A PLANET TO EXPLORE";
-          orbitChips.forEach(function (other) {
-            other.classList.toggle("is-highlighted", other === chip);
-          });
-        };
-        orbitChips.forEach(function (chip) {
-          chip.addEventListener("mouseenter", function () { showOrbit(chip); });
-          chip.addEventListener("focus", function () { showOrbit(chip); });
-          chip.addEventListener("click", function () { showOrbit(chip); });
-        });
-        orbitScene.addEventListener("mouseleave", function () {
-          if (!orbitScene.contains(document.activeElement)) showOrbit(null);
-        });
-        orbitScene.addEventListener("focusout", function () {
-          window.requestAnimationFrame(function () {
-            if (!orbitScene.contains(document.activeElement)) showOrbit(null);
-          });
-        });
-      }
-
-      var timeline = document.querySelector(".jobs");
-      var timelineProgress = document.querySelector(".jobs-progress");
-      if (timeline && timelineProgress) {
-        var timelineJobs = Array.prototype.slice.call(timeline.querySelectorAll(".job"));
-        var progressScheduled = false;
-        var updateTimeline = function () {
-          progressScheduled = false;
-          var top = timeline.getBoundingClientRect().top;
-          var maxFill = Math.max(0, timeline.offsetHeight - 86);
-          var fill = Math.min(maxFill, Math.max(0, window.innerHeight * .72 - top - 43));
-          timelineProgress.style.height = fill + "px";
-          timelineJobs.forEach(function (job) {
-            job.classList.toggle("is-active", job.offsetTop + 8 <= fill);
-          });
-        };
-        var scheduleTimeline = function () {
-          if (!progressScheduled) {
-            progressScheduled = true;
-            window.requestAnimationFrame(updateTimeline);
-          }
-        };
-        window.addEventListener("scroll", scheduleTimeline, { passive: true });
-        window.addEventListener("resize", scheduleTimeline);
-        updateTimeline();
-      }
-    }());
+    // Vercel Web Analytics: cookieless page views. Needs switching on in the Vercel dashboard.
+    if (location.hostname === 'arshit.growthgrid.studio') document.head.append(Object.assign(document.createElement('script'), { src: '/_vercel/insights/script.js', defer: true }));
   </script>
 </body>
 </html>

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#bfe5d1">
+  <meta name="robots" content="noindex">
+  <title>Page not found — Arshit Jolapara</title>
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.css">
+  <style>
+    .lost{min-height:100svh;display:flex;align-items:center;padding:56px;background:var(--wall) url(/assets/desk/bin-day.webp) 50% 100%/cover;color:var(--scene-text)}
+    .night .lost{background-image:url(/assets/desk/bin-night.webp)}
+    .lost div{max-width:440px}
+    .lost h1{font-size:clamp(40px,4.8vw,68px)}
+    .lost p{font-size:19px;margin:18px 0 26px}
+    .night .lost .btn.soft{background:#0f332d;color:#fff}
+    @media(max-width:1023px) and (orientation:portrait){.lost{align-items:flex-start;padding:72px 24px;background-position:72% 100%;background-size:auto 128%}}
+  </style>
+  <script>try{if(localStorage.getItem('lights')==='off')document.documentElement.classList.add('night')}catch(e){}</script>
+</head>
+<body>
+  <main class="lost">
+    <div>
+      <h1>This page isn't on the desk.</h1>
+      <p>The link may be old or mistyped. Everything else is still where it should be.</p>
+      <div class="cta"><a class="btn hot" href="/">Back to the desk</a><a class="btn soft" href="/#quick">Quick view</a></div>
+    </div>
+  </main>
+</body>
+</html>
